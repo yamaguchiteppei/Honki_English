@@ -1,0 +1,252 @@
+# 採用・人事
+applicant|名|応募者|Each *applicant* must submit two letters of recommendation.|応募者は各自、推薦状を2通提出しなければならない。
+candidate|名|候補者|We invited three *candidates* for a second interview.|候補者3名を二次面接に招いた。
+résumé|名|履歴書|Please attach your *résumé* to the online form.|オンラインフォームに履歴書を添付してください。
+qualified|形|資格・能力のある|She is highly *qualified* for the position.|彼女はその職に十分な能力がある。
+hire|動|雇う|The firm plans to *hire* ten engineers this year.|その会社は今年、技術者を10名雇う予定だ。
+recruit|動|募集する、採用する|We *recruit* new staff every spring.|当社は毎年春に新しい職員を募集する。
+employee|名|従業員|Every *employee* receives a free health check.|全従業員が無料の健康診断を受けられる。
+supervisor|名|上司、監督者|Ask your *supervisor* before changing your shift.|シフトを変える前に上司に確認しなさい。
+promotion|名|昇進；販売促進|Her *promotion* to manager was announced on Monday.|彼女の部長への昇進は月曜日に発表された。
+transfer|動|異動させる、移す|He was *transferred* to the Nagoya branch.|彼は名古屋支店へ異動になった。
+resign|動|辞任する|The director *resigned* for personal reasons.|その役員は一身上の都合で辞任した。
+retire|動|退職する|Mr. Hall will *retire* after thirty years with us.|ホール氏は勤続30年で退職する。
+benefits|名|福利厚生|The job offers good *benefits*, including paid leave.|その仕事は有給休暇など福利厚生が充実している。
+evaluate|動|評価する|Managers *evaluate* staff performance twice a year.|管理職は年2回、職員の業績を評価する。
+appoint|動|任命する|Ms. Ortiz was *appointed* head of sales.|オルティス氏が営業部長に任命された。
+personnel|名|職員；人事部|Only authorized *personnel* may enter this room.|許可された職員のみ入室できる。
+colleague|名|同僚|A *colleague* helped me finish the slides.|同僚がスライドの仕上げを手伝ってくれた。
+requirement|名|必要条件|A driver's license is a *requirement* for this job.|この仕事には運転免許が必須だ。
+probation|名|試用期間|New hires are on *probation* for three months.|新入社員は3か月間、試用期間となる。
+workforce|名|全従業員、労働力|The company doubled its *workforce* in two years.|その会社は2年で従業員数を倍にした。
+# 会議・オフィス
+agenda|名|議題|The *agenda* for the meeting has been sent out.|会議の議題は送付済みだ。
+attend|動|出席する|Over fifty people *attended* the seminar.|50人以上がセミナーに出席した。
+postpone|動|延期する|The meeting was *postponed* until Thursday.|会議は木曜日まで延期された。
+schedule|動|予定する|The interview is *scheduled* for two o'clock.|面接は2時に予定されている。
+conduct|動|実施する|We will *conduct* a survey next month.|来月、調査を実施する。
+minutes|名|議事録|Who is taking the *minutes* today?|今日は誰が議事録を取りますか。
+proposal|名|提案（書）|The board accepted our *proposal*.|取締役会は私たちの提案を受け入れた。
+consensus|名|合意|The team reached a *consensus* on the design.|チームはデザインについて合意に達した。
+deadline|名|締め切り|We must meet the *deadline* for the report.|報告書の締め切りに間に合わせなければならない。
+assign|動|割り当てる|The project was *assigned* to Mr. Kato.|その企画は加藤氏に割り当てられた。
+submit|動|提出する|Please *submit* your expense report by Friday.|金曜日までに経費報告書を提出してください。
+distribute|動|配布する|Copies were *distributed* before the talk.|講演の前に資料が配布された。
+equipment|名|設備、機器（不可算）|The office *equipment* is checked every month.|事務機器は毎月点検される。
+supplies|名|用品|Office *supplies* are kept in this cabinet.|事務用品はこの棚に保管されている。
+install|動|設置する|A new printer was *installed* yesterday.|昨日、新しいプリンターが設置された。
+maintenance|名|保守、整備|The server is down for *maintenance*.|サーバーは保守のため停止している。
+headquarters|名|本社|The company moved its *headquarters* to Kobe.|その会社は本社を神戸へ移した。
+branch|名|支店|Our Osaka *branch* opened last year.|大阪支店は昨年開業した。
+department|名|部署|Which *department* do you work in?|どの部署で働いていますか。
+convene|動|（会議を）招集する、開く|The committee will *convene* again in May.|委員会は5月に再び開かれる。
+# 契約・法務
+contract|名|契約（書）|Both sides signed the *contract* on Monday.|両者は月曜日に契約書に署名した。
+agreement|名|合意、契約|They reached an *agreement* after long talks.|長い話し合いの末、合意に達した。
+negotiate|動|交渉する|We *negotiated* a lower price with the supplier.|仕入れ先と値下げを交渉した。
+terms|名|条件|Read the *terms* of the lease carefully.|賃貸契約の条件をよく読みなさい。
+expire|動|期限が切れる|My passport will *expire* in June.|私のパスポートは6月に期限が切れる。
+renew|動|更新する|You can *renew* your membership online.|会員資格はオンラインで更新できる。
+valid|形|有効な|This coupon is *valid* until December 31.|このクーポンは12月31日まで有効だ。
+comply|動|従う、順守する|All products must *comply* with safety rules.|全製品は安全規則に従わなければならない。
+regulation|名|規則、規制|New *regulations* apply to food labels.|食品表示に新しい規制が適用される。
+policy|名|方針、規定|Our return *policy* is printed on the receipt.|返品規定はレシートに印刷されている。
+authorize|動|権限を与える、許可する|Only the manager can *authorize* a refund.|返金を許可できるのは店長だけだ。
+approve|動|承認する|The budget was *approved* yesterday.|予算は昨日承認された。
+confidential|形|機密の|Please keep this information *confidential*.|この情報は内密にしてください。
+mandatory|形|義務的な|Attendance at the safety course is *mandatory*.|安全講習への出席は義務だ。
+obligation|名|義務|You are under no *obligation* to buy anything.|購入の義務は一切ありません。
+signature|名|署名|The form requires your *signature* on page two.|用紙の2ページ目に署名が必要だ。
+document|名|書類|Please scan this *document* and send it to me.|この書類をスキャンして送ってください。
+enclose|動|同封する|I have *enclosed* a copy of the invoice.|請求書の写しを同封しました。
+party|名|（契約の）当事者|Either *party* may end the contract.|いずれの当事者も契約を終了できる。
+liable|形|法的責任がある|The store is not *liable* for lost items.|当店は紛失物の責任を負いません。
+# 会計・財務
+invoice|名|請求書|The *invoice* must be paid within thirty days.|請求書は30日以内に支払わなければならない。
+budget|名|予算|The project was finished under *budget*.|その企画は予算内で完了した。
+expense|名|費用、経費|Travel *expenses* will be covered by the company.|旅費は会社が負担する。
+revenue|名|収益、歳入|Online sales make up half of our *revenue*.|オンライン販売が収益の半分を占める。
+profit|名|利益|The company made a *profit* for the first time.|その会社は初めて利益を出した。
+estimate|名|見積もり|Could you give us an *estimate* for the repairs?|修理の見積もりをいただけますか。
+reimburse|動|払い戻す|You will be *reimbursed* for your train fare.|電車賃は払い戻されます。
+refund|名|返金|She asked for a full *refund*.|彼女は全額返金を求めた。
+deposit|名|保証金、頭金|A *deposit* of $100 is required.|100ドルの保証金が必要だ。
+balance|名|残高|You can check your account *balance* by phone.|口座残高は電話で確認できる。
+transaction|名|取引|Each *transaction* is recorded automatically.|各取引は自動で記録される。
+quarter|名|四半期|Sales rose in the third *quarter*.|第3四半期に売上が伸びた。
+fiscal|形|会計の|The *fiscal* year ends in March.|会計年度は3月に終わる。
+accounting|名|会計、経理|Send the receipt to the *accounting* department.|領収書を経理部に送ってください。
+audit|名|監査|The annual *audit* starts next week.|年次監査は来週始まる。
+investment|名|投資|The new machine was a wise *investment*.|新しい機械は賢い投資だった。
+fund|動|資金を提供する|The museum is *funded* by the city.|その美術館は市の資金で運営されている。
+overdue|形|期限を過ぎた|Your payment is two weeks *overdue*.|お支払いが2週間遅れています。
+reduce|動|減らす|We need to *reduce* our energy costs.|光熱費を減らす必要がある。
+exceed|動|超える|Orders *exceeded* our expectations.|注文は予想を超えた。
+# マーケティング・営業
+advertise|動|広告する|They *advertised* the sale on local radio.|彼らは地元のラジオでセールを宣伝した。
+launch|動|開始する、発売する|The company will *launch* a new phone in May.|その会社は5月に新しい電話を発売する。
+campaign|名|（宣伝などの）活動|The *campaign* attracted many young customers.|その宣伝活動は多くの若い顧客を集めた。
+brochure|名|パンフレット|Take a free *brochure* from the desk.|受付から無料のパンフレットをお取りください。
+survey|名|調査|The *survey* was completed by 500 customers.|500人の客が調査に回答した。
+feedback|名|意見、感想|We welcome *feedback* from our users.|利用者からの意見を歓迎します。
+loyal|形|忠実な|*Loyal* customers receive a special discount.|常連客には特別割引がある。
+target|動|対象にする|The ad *targets* people in their twenties.|その広告は20代を対象にしている。
+competitor|名|競合他社|Our prices are lower than our *competitors'*.|当社の価格は競合他社より低い。
+trend|名|傾向、流行|The report describes recent *trends* in travel.|その報告書は最近の旅行の傾向を説明している。
+demand|名|需要|*Demand* for electric cars is growing.|電気自動車の需要が伸びている。
+range|名|幅、品ぞろえ|The shop sells a wide *range* of tea.|その店は幅広い種類のお茶を売っている。
+feature|動|特集する、特色とする|The magazine *featured* our restaurant.|その雑誌は当店を特集した。
+endorse|動|推薦する、支持する|The product is *endorsed* by a famous chef.|その製品は有名シェフが推薦している。
+exhibit|動|展示する|We *exhibited* our products at the trade show.|見本市で製品を展示した。
+representative|名|担当者、代表者|A sales *representative* will call you tomorrow.|明日、営業担当者がお電話します。
+prospective|形|見込みのある|The guide is for *prospective* buyers.|この案内は購入検討者向けだ。
+strategy|名|戦略|The team presented a new sales *strategy*.|チームは新しい販売戦略を発表した。
+reputation|名|評判|The hotel has a *reputation* for good service.|そのホテルはサービスの良さで評判だ。
+boost|動|高める、増やす|The event *boosted* sales by ten percent.|その催しで売上が10％伸びた。
+# 物流・購買
+shipment|名|発送（品）|The *shipment* arrived a day early.|荷物は1日早く届いた。
+warehouse|名|倉庫|The goods are stored in a *warehouse*.|商品は倉庫に保管されている。
+inventory|名|在庫|We check our *inventory* every Sunday.|毎週日曜日に在庫を確認する。
+supplier|名|仕入れ先、供給業者|We are looking for a new paper *supplier*.|新しい紙の仕入れ先を探している。
+purchase|動|購入する|Tickets can be *purchased* online.|チケットはオンラインで購入できる。
+deliver|動|配達する|The desk will be *delivered* on Friday.|机は金曜日に配達される。
+delay|動|遅らせる|The flight was *delayed* by fog.|その便は霧で遅れた。
+track|動|追跡する|You can *track* your package on our app.|アプリで荷物を追跡できる。
+bulk|名|大量|We buy paper in *bulk* to save money.|節約のため紙を大量に買う。
+quantity|名|量、数量|Please check the *quantity* before you order.|注文前に数量を確認してください。
+available|形|入手できる、都合がつく|The shirt is *available* in four colors.|そのシャツは4色ある。
+out of stock|句|在庫切れで|I'm sorry, that size is *out of stock*.|申し訳ありませんが、そのサイズは在庫切れです。
+fragile|形|壊れやすい|Mark the box if the contents are *fragile*.|中身が壊れやすい場合は箱に印を付けなさい。
+freight|名|貨物|*Freight* costs have risen sharply.|貨物輸送費が急上昇した。
+customs|名|税関|The package is being held at *customs*.|荷物は税関で止められている。
+load|動|積む|Workers are *loading* boxes onto a truck.|作業員がトラックに箱を積んでいる。
+container|名|容器、コンテナ|Store the powder in a dry *container*.|粉末は乾いた容器に保管しなさい。
+vendor|名|販売業者|Several *vendors* sent us price lists.|数社の販売業者が価格表を送ってきた。
+expedite|動|早める|We paid extra to *expedite* the order.|注文を早めるために追加料金を払った。
+defective|形|欠陥のある|*Defective* items will be replaced for free.|欠陥品は無料で交換します。
+# 製造・品質
+manufacture|動|製造する|These parts are *manufactured* in Vietnam.|これらの部品はベトナムで製造されている。
+assemble|動|組み立てる|The chair is easy to *assemble*.|その椅子は組み立てやすい。
+facility|名|施設|The new *facility* will employ 200 people.|新施設は200人を雇用する。
+inspect|動|検査する|Engineers *inspect* the bridge every year.|技術者が毎年その橋を検査する。
+quality|名|品質|We never compromise on *quality*.|私たちは品質に決して妥協しない。
+durable|形|耐久性のある|The bag is made of *durable* cloth.|そのかばんは丈夫な布でできている。
+material|名|材料、素材|We use only natural *materials*.|天然素材のみを使用している。
+efficient|形|効率的な|The new system is much more *efficient*.|新しいシステムの方がずっと効率的だ。
+capacity|名|収容力、生産能力|The hall has a seating *capacity* of 800.|そのホールは800席を収容する。
+output|名|生産高|Factory *output* rose by five percent.|工場の生産高が5％増えた。
+operate|動|操作する、営業する|Can you *operate* this machine?|この機械を操作できますか。
+procedure|名|手順|Follow the safety *procedures* at all times.|常に安全手順に従いなさい。
+precise|形|正確な|The job requires *precise* measurements.|その仕事には正確な測定が必要だ。
+prototype|名|試作品|Engineers tested the first *prototype*.|技術者が最初の試作品を試験した。
+component|名|構成部品|One small *component* was missing.|小さな部品が1つ足りなかった。
+malfunction|名|故障、不調|A *malfunction* stopped the production line.|故障で生産ラインが止まった。
+hazardous|形|危険な|Wear gloves when handling *hazardous* materials.|危険物を扱うときは手袋をしなさい。
+protective|形|保護する|Visitors must wear *protective* glasses.|見学者は保護眼鏡を着用しなければならない。
+modify|動|修正する|The design was *modified* after the test.|試験後に設計が修正された。
+warranty|名|保証（書）|The oven comes with a two-year *warranty*.|そのオーブンには2年保証が付いている。
+# 出張・旅行
+itinerary|名|旅程（表）|I'll e-mail you the *itinerary* tonight.|今夜、旅程表をメールします。
+departure|名|出発|*Departure* is scheduled for 9:15.|出発は9時15分の予定だ。
+accommodation|名|宿泊施設|The price includes *accommodation* and meals.|料金には宿泊と食事が含まれる。
+reservation|名|予約|I'd like to make a *reservation* for two.|2名で予約したいのですが。
+confirm|動|確認する|Please *confirm* your booking by e-mail.|メールで予約を確認してください。
+luggage|名|荷物（不可算）|You may bring one piece of *luggage*.|荷物は1つ持ち込めます。
+passenger|名|乗客|*Passengers* should board through Gate 5.|乗客は5番ゲートからご搭乗ください。
+destination|名|目的地|Kyoto is a popular tourist *destination*.|京都は人気の観光地だ。
+fare|名|運賃|Bus *fares* will go up in April.|4月にバス運賃が上がる。
+aisle|名|通路|Would you prefer an *aisle* seat?|通路側の席がよろしいですか。
+commute|動|通勤する|She *commutes* to work by bicycle.|彼女は自転車で通勤している。
+connecting flight|句|乗り継ぎ便|We missed our *connecting flight*.|乗り継ぎ便に乗り遅れた。
+abroad|副|海外へ|He often travels *abroad* on business.|彼はよく出張で海外へ行く。
+expense report|句|経費報告書|Attach your receipts to the *expense report*.|経費報告書に領収書を添付しなさい。
+vehicle|名|車両|Rental *vehicles* must be returned by noon.|レンタル車両は正午までに返却のこと。
+detour|名|迂回路|We took a *detour* because of roadwork.|道路工事のため迂回した。
+currency|名|通貨|You can exchange *currency* at the airport.|空港で通貨を両替できる。
+complimentary|形|無料の|Guests receive a *complimentary* breakfast.|宿泊客は無料の朝食を受けられる。
+vacancy|名|空室、欠員|The hotel has no *vacancies* tonight.|そのホテルは今夜満室だ。
+accompany|動|同行する|An interpreter will *accompany* the visitors.|通訳が訪問客に同行する。
+# 不動産・施設
+property|名|不動産、所有物|The *property* is close to the station.|その物件は駅に近い。
+lease|名|賃貸借契約|The *lease* ends in September.|賃貸契約は9月に終わる。
+tenant|名|借り主|The *tenant* pays for water and electricity.|借り主が水道代と電気代を払う。
+landlord|名|家主|The *landlord* agreed to repair the roof.|家主は屋根の修理に同意した。
+renovate|動|改装する|The lobby was *renovated* last winter.|ロビーは昨冬改装された。
+construction|名|建設|The road is closed for *construction*.|その道路は工事のため閉鎖中だ。
+located|形|位置している|The office is *located* on the third floor.|その事務所は3階にある。
+convenient|形|便利な|The hotel is *convenient* for the airport.|そのホテルは空港に便利だ。
+spacious|形|広々とした|The apartment has a *spacious* kitchen.|そのアパートには広々とした台所がある。
+furnished|形|家具付きの|We are looking for a *furnished* room.|家具付きの部屋を探している。
+utilities|名|公共料金（電気・水道など）|*Utilities* are included in the rent.|公共料金は家賃に含まれている。
+resident|名|住民|*Residents* can use the gym for free.|住民はジムを無料で使える。
+entrance|名|入口|Meet me at the main *entrance*.|正面入口で会いましょう。
+adjacent|形|隣接した|The parking area is *adjacent* to the hall.|駐車場はホールに隣接している。
+architect|名|建築家|The *architect* presented two designs.|建築家は2つの設計案を示した。
+accessible|形|利用しやすい、行きやすい|The museum is easily *accessible* by bus.|その美術館はバスで行きやすい。
+premises|名|敷地、構内|Smoking is not allowed on the *premises*.|敷地内は禁煙だ。
+relocate|動|移転する|The firm will *relocate* to a larger building.|その会社はより大きな建物へ移転する。
+landscape|名|景観、造園|The garden has won *landscape* awards.|その庭は造園の賞を受けている。
+occupy|動|占める、使用する|A law firm *occupies* the top floor.|法律事務所が最上階を使用している。
+# 顧客対応・店舗
+complaint|名|苦情|We received a *complaint* about the noise.|騒音について苦情を受けた。
+apologize|動|謝罪する|We *apologize* for the late reply.|お返事が遅れたことをお詫びします。
+inconvenience|名|不便、迷惑|We are sorry for any *inconvenience*.|ご不便をおかけして申し訳ございません。
+inquiry|名|問い合わせ|Thank you for your *inquiry* about our tours.|ツアーについてのお問い合わせありがとうございます。
+respond|動|返答する|We *respond* to every message within a day.|すべてのメッセージに1日以内に返答します。
+resolve|動|解決する|The problem was *resolved* quickly.|その問題はすぐに解決した。
+satisfied|形|満足した|Most guests were *satisfied* with their stay.|ほとんどの宿泊客は滞在に満足した。
+exchange|動|交換する|Can I *exchange* this for a larger size?|大きいサイズに交換できますか。
+receipt|名|レシート、領収書|Keep your *receipt* in case you need a refund.|返金に備えてレシートを保管してください。
+merchandise|名|商品（不可算）|All *merchandise* is 20 percent off today.|本日は全商品が20％引きだ。
+patron|名|（店などの）利用客|Library *patrons* may borrow ten books.|図書館の利用者は10冊まで借りられる。
+subscribe|動|定期購読する|Over 3,000 people *subscribe* to the magazine.|3,000人以上がその雑誌を定期購読している。
+eligible|形|資格がある|Students are *eligible* for a discount.|学生は割引の対象となる。
+exclusive|形|独占的な、限定の|Members enjoy *exclusive* offers.|会員は限定の特典を受けられる。
+courteous|形|礼儀正しい|The staff were friendly and *courteous*.|スタッフは親切で礼儀正しかった。
+assistance|名|支援、援助|Call this number if you need *assistance*.|援助が必要ならこの番号に電話しなさい。
+prompt|形|迅速な|Thank you for your *prompt* reply.|迅速なお返事をありがとうございます。
+cashier|名|レジ係|Please show the coupon to the *cashier*.|レジ係にクーポンを見せてください。
+retail|名|小売り|She has ten years of *retail* experience.|彼女には10年の小売業経験がある。
+guarantee|動|保証する|We *guarantee* next-day delivery.|翌日配達を保証します。
+# 差がつく副詞・つなぎ
+approximately|副|およそ|The tour takes *approximately* two hours.|ツアーはおよそ2時間かかる。
+currently|副|現在|The position is *currently* open.|その職は現在募集中だ。
+previously|副|以前に|He *previously* worked for a bank.|彼は以前銀行で働いていた。
+eventually|副|最終的に|The two firms *eventually* merged.|両社は最終的に合併した。
+frequently|副|頻繁に|These questions are *frequently* asked.|これらの質問は頻繁に寄せられる。
+immediately|副|すぐに|Please report any damage *immediately*.|破損はすぐに報告してください。
+temporarily|副|一時的に|The store is *temporarily* closed.|その店は一時的に閉まっている。
+significantly|副|著しく|Costs have fallen *significantly*.|費用が著しく下がった。
+relatively|副|比較的|The process is *relatively* simple.|その手順は比較的簡単だ。
+nearly|副|ほとんど、ほぼ|*Nearly* all the seats were taken.|ほぼすべての席が埋まっていた。
+hardly|副|ほとんど〜ない|There is *hardly* any paper left.|紙はほとんど残っていない。
+otherwise|副|さもなければ|Book early; *otherwise*, you may not get a seat.|早めに予約を。さもないと席が取れないかもしれない。
+therefore|副|したがって|It rained; *therefore*, the event was moved indoors.|雨が降った。したがって行事は屋内に移された。
+however|副|しかしながら|The room is small; *however*, it has a nice view.|部屋は狭い。しかし眺めは良い。
+furthermore|副|さらに|The plan is cheap; *furthermore*, it is simple.|その計画は安い。さらに単純だ。
+although|接|〜だけれども|*Although* it was late, we finished the work.|遅かったが、私たちは仕事を終えた。
+unless|接|〜でない限り|You cannot enter *unless* you have a pass.|通行証がない限り入れない。
+whereas|接|〜である一方で|Sales rose in Asia, *whereas* they fell in Europe.|アジアでは売上が伸びた一方、欧州では落ちた。
+despite|前|〜にもかかわらず|*Despite* the rain, many people came.|雨にもかかわらず多くの人が来た。
+according to|句|〜によれば|*According to* the report, prices will rise.|報告書によれば価格は上がる。
+# 多義語・言い換え
+issue|名|問題；（雑誌の）号|The article is in the May *issue*.|その記事は5月号に載っている。
+address|動|対処する；演説する|We must *address* this problem today.|今日この問題に対処しなければならない。
+book|動|予約する|I *booked* a table for six.|6名で席を予約した。
+cover|動|（費用を）賄う；扱う|The fee *covers* lunch and drinks.|料金には昼食と飲み物が含まれる。
+present|形|現在の；出席している|All members were *present* at the meeting.|全員が会議に出席していた。
+subject to|句|〜の対象となる、〜しうる|Prices are *subject to* change.|価格は変更されることがある。
+outstanding|形|傑出した；未払いの|You have an *outstanding* balance of $40.|40ドルの未払い残高があります。
+term|名|期間；用語|The *term* of the loan is five years.|融資の期間は5年だ。
+figure|名|数字；人物|The latest sales *figures* look good.|最新の売上の数字は良好だ。
+run|動|運営する；作動する|She *runs* a small design company.|彼女は小さなデザイン会社を経営している。
+charge|名|料金；責任|Delivery is free of *charge*.|配達は無料だ。
+notice|名|通知、掲示|Give one month's *notice* before moving out.|退去の1か月前に通知しなさい。
+position|名|職；位置|She applied for a *position* in finance.|彼女は財務の職に応募した。
+field|名|分野；現場|He is an expert in the *field* of energy.|彼はエネルギー分野の専門家だ。
+draft|名|下書き、草案|I'll send you a *draft* by noon.|正午までに下書きを送ります。
+raise|動|（金を）集める；上げる|The event *raised* $5,000 for the school.|その催しは学校のために5,000ドルを集めた。
+meet|動|（要求を）満たす|This product *meets* all safety standards.|この製品はすべての安全基準を満たしている。
+account|名|口座；取引先；説明|He manages our largest *account*.|彼は最大の取引先を担当している。
+due|形|期限が来た；到着予定の|The report is *due* on Friday.|報告書の提出期限は金曜日だ。
+note|動|注意する、気に留める|Please *note* that the office is closed today.|本日は休業ですのでご注意ください。

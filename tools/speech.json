@@ -1,0 +1,3917 @@
+[
+ {
+  "id": "p1-1",
+  "segs": [
+   [
+    "W1",
+    "A man is handing out documents.",
+    "A"
+   ],
+   [
+    "W1",
+    "The table is covered with dishes.",
+    "B"
+   ],
+   [
+    "W1",
+    "One of the women is pointing at a chart.",
+    "C"
+   ],
+   [
+    "W1",
+    "Some people are leaving the room.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p1-2",
+  "segs": [
+   [
+    "M2",
+    "A worker is pushing a cart.",
+    "A"
+   ],
+   [
+    "M2",
+    "Some boxes have fallen onto the floor.",
+    "B"
+   ],
+   [
+    "M2",
+    "A worker is climbing a ladder.",
+    "C"
+   ],
+   [
+    "M2",
+    "A truck is being unloaded.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p1-3",
+  "segs": [
+   [
+    "W2",
+    "Bicycles are being repaired.",
+    "A"
+   ],
+   [
+    "W2",
+    "A cyclist is crossing the street.",
+    "B"
+   ],
+   [
+    "W2",
+    "A railing is being painted.",
+    "C"
+   ],
+   [
+    "W2",
+    "Bicycles have been parked in a row.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p1-4",
+  "segs": [
+   [
+    "M1",
+    "A woman is handing a document to a man.",
+    "A"
+   ],
+   [
+    "M1",
+    "A man is using a photocopier.",
+    "B"
+   ],
+   [
+    "M1",
+    "They are seated side by side.",
+    "C"
+   ],
+   [
+    "M1",
+    "They are shaking hands.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p1-5",
+  "segs": [
+   [
+    "W1",
+    "A customer is paying at a register.",
+    "A"
+   ],
+   [
+    "W1",
+    "Some fruit is displayed for sale.",
+    "B"
+   ],
+   [
+    "W1",
+    "Some baskets are being washed.",
+    "C"
+   ],
+   [
+    "W1",
+    "A vendor is folding up a table.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p1-6",
+  "segs": [
+   [
+    "M2",
+    "A man is looking through a window.",
+    "A"
+   ],
+   [
+    "M2",
+    "A man is standing on a ladder.",
+    "B"
+   ],
+   [
+    "M2",
+    "Workers are removing a door.",
+    "C"
+   ],
+   [
+    "M2",
+    "A ladder is being carried across a lawn.",
+    "D"
+   ]
+  ]
+ },
+ {
+  "id": "p2-1",
+  "segs": [
+   [
+    "M1",
+    "Where should I leave these packages?"
+   ],
+   [
+    "W2",
+    "She left yesterday.",
+    "A"
+   ],
+   [
+    "W2",
+    "Next to the front desk, please.",
+    "B"
+   ],
+   [
+    "W2",
+    "About five kilos each.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-2",
+  "segs": [
+   [
+    "W1",
+    "When will the new catalog be printed?"
+   ],
+   [
+    "M2",
+    "At the printing company.",
+    "A"
+   ],
+   [
+    "M2",
+    "In full color.",
+    "B"
+   ],
+   [
+    "M2",
+    "By the end of the month.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-3",
+  "segs": [
+   [
+    "M2",
+    "Who’s leading the training session tomorrow?"
+   ],
+   [
+    "W1",
+    "It’s been canceled, actually.",
+    "A"
+   ],
+   [
+    "W1",
+    "The train leaves at ten.",
+    "B"
+   ],
+   [
+    "W1",
+    "In the main conference room.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-4",
+  "segs": [
+   [
+    "W2",
+    "Why was the delivery delayed?"
+   ],
+   [
+    "M1",
+    "No, it was on Tuesday.",
+    "A"
+   ],
+   [
+    "M1",
+    "To the loading dock.",
+    "B"
+   ],
+   [
+    "M1",
+    "There was heavy snow in the north.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-5",
+  "segs": [
+   [
+    "M1",
+    "How often do you update the website?"
+   ],
+   [
+    "W1",
+    "On the second page.",
+    "A"
+   ],
+   [
+    "W1",
+    "Since last year.",
+    "B"
+   ],
+   [
+    "W1",
+    "Every Friday afternoon.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-6",
+  "segs": [
+   [
+    "W1",
+    "Would you like tea or coffee?"
+   ],
+   [
+    "M1",
+    "Yes, I like the office.",
+    "A"
+   ],
+   [
+    "M1",
+    "Just water is fine, thanks.",
+    "B"
+   ],
+   [
+    "M1",
+    "For about an hour.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-7",
+  "segs": [
+   [
+    "M2",
+    "Didn’t you send the invoice this morning?"
+   ],
+   [
+    "W2",
+    "I’m still waiting for approval.",
+    "A"
+   ],
+   [
+    "W2",
+    "In a small envelope.",
+    "B"
+   ],
+   [
+    "W2",
+    "The voice was too quiet.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-8",
+  "segs": [
+   [
+    "W2",
+    "Could you help me move this cabinet?"
+   ],
+   [
+    "M2",
+    "The movie was excellent.",
+    "A"
+   ],
+   [
+    "M2",
+    "He helped himself to lunch.",
+    "B"
+   ],
+   [
+    "M2",
+    "Sure, let me finish this e-mail first.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-9",
+  "segs": [
+   [
+    "M1",
+    "The projector in Room 4 isn’t working."
+   ],
+   [
+    "W2",
+    "Four people signed up.",
+    "A"
+   ],
+   [
+    "W2",
+    "Yes, I work on weekends.",
+    "B"
+   ],
+   [
+    "W2",
+    "I’ll call the technical team.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-10",
+  "segs": [
+   [
+    "W1",
+    "Which candidate did you like best?"
+   ],
+   [
+    "M2",
+    "Yes, she did.",
+    "A"
+   ],
+   [
+    "M2",
+    "I haven’t met all of them yet.",
+    "B"
+   ],
+   [
+    "M2",
+    "The best time is noon.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-11",
+  "segs": [
+   [
+    "M2",
+    "You’ve been to the Osaka office, haven’t you?"
+   ],
+   [
+    "W1",
+    "Yes, twice last year.",
+    "A"
+   ],
+   [
+    "W1",
+    "It has ten floors.",
+    "B"
+   ],
+   [
+    "W1",
+    "An official statement.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-12",
+  "segs": [
+   [
+    "W2",
+    "How much does the premium plan cost?"
+   ],
+   [
+    "M1",
+    "There’s a price list on our site.",
+    "A"
+   ],
+   [
+    "M1",
+    "It was a good plan.",
+    "B"
+   ],
+   [
+    "M1",
+    "For three users.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-13",
+  "segs": [
+   [
+    "M1",
+    "Why don’t we take a short break?"
+   ],
+   [
+    "W1",
+    "Good idea. Let’s meet back here at three.",
+    "A"
+   ],
+   [
+    "W1",
+    "Because it was broken.",
+    "B"
+   ],
+   [
+    "W1",
+    "He took the short route.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-14",
+  "segs": [
+   [
+    "W1",
+    "Has the manager signed the contract?"
+   ],
+   [
+    "M1",
+    "At the sign on the corner.",
+    "A"
+   ],
+   [
+    "M1",
+    "It’s on her desk now.",
+    "B"
+   ],
+   [
+    "M1",
+    "A two-year contract.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-15",
+  "segs": [
+   [
+    "M2",
+    "What’s the fastest way to the convention center?"
+   ],
+   [
+    "W2",
+    "About two thousand people.",
+    "A"
+   ],
+   [
+    "W2",
+    "Take the express train from Platform 2.",
+    "B"
+   ],
+   [
+    "W2",
+    "It starts fast.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-16",
+  "segs": [
+   [
+    "W2",
+    "Should I book the flight now or wait until next week?"
+   ],
+   [
+    "M2",
+    "A window seat, please.",
+    "A"
+   ],
+   [
+    "M2",
+    "Prices usually go up later.",
+    "B"
+   ],
+   [
+    "M2",
+    "I read that book.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-17",
+  "segs": [
+   [
+    "M1",
+    "Isn’t the workshop supposed to start at nine?"
+   ],
+   [
+    "W2",
+    "I bought it at the shop.",
+    "A"
+   ],
+   [
+    "W2",
+    "Yes, I suppose he is.",
+    "B"
+   ],
+   [
+    "W2",
+    "The speaker is stuck in traffic.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-18",
+  "segs": [
+   [
+    "W1",
+    "Do you know where the spare keys are kept?"
+   ],
+   [
+    "M2",
+    "Try the drawer under the counter.",
+    "A"
+   ],
+   [
+    "M2",
+    "Yes, he is very tall.",
+    "B"
+   ],
+   [
+    "M2",
+    "I kept the receipt.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-19",
+  "segs": [
+   [
+    "M2",
+    "We’re running low on printer paper."
+   ],
+   [
+    "W1",
+    "I ordered some more this morning.",
+    "A"
+   ],
+   [
+    "W1",
+    "He runs every day.",
+    "B"
+   ],
+   [
+    "W1",
+    "The newspaper is on the table.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-20",
+  "segs": [
+   [
+    "W2",
+    "Who do I talk to about changing my shift?"
+   ],
+   [
+    "M1",
+    "Yes, we talked yesterday.",
+    "A"
+   ],
+   [
+    "M1",
+    "The schedule is handled by Ms. Rivera.",
+    "B"
+   ],
+   [
+    "M1",
+    "A little more change, please.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-21",
+  "segs": [
+   [
+    "M1",
+    "Will the store be open during the renovation?"
+   ],
+   [
+    "W1",
+    "I opened it carefully.",
+    "A"
+   ],
+   [
+    "W1",
+    "A new carpet.",
+    "B"
+   ],
+   [
+    "W1",
+    "Only the first floor.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-22",
+  "segs": [
+   [
+    "W1",
+    "Can you give me a hand with this report?"
+   ],
+   [
+    "M1",
+    "I have a meeting in five minutes.",
+    "A"
+   ],
+   [
+    "M1",
+    "The reporter arrived early.",
+    "B"
+   ],
+   [
+    "M1",
+    "On the other hand.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-23",
+  "segs": [
+   [
+    "M2",
+    "How did the presentation go?"
+   ],
+   [
+    "W2",
+    "Yes, it is present.",
+    "A"
+   ],
+   [
+    "W2",
+    "The clients asked a lot of questions.",
+    "B"
+   ],
+   [
+    "W2",
+    "I went by taxi.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-24",
+  "segs": [
+   [
+    "W2",
+    "Whose turn is it to order lunch?"
+   ],
+   [
+    "M2",
+    "I did it last time.",
+    "A"
+   ],
+   [
+    "M2",
+    "Turn left at the light.",
+    "B"
+   ],
+   [
+    "M2",
+    "A sandwich and a salad.",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p2-25",
+  "segs": [
+   [
+    "M1",
+    "Let’s review the budget before the meeting."
+   ],
+   [
+    "W1",
+    "The view is beautiful.",
+    "A"
+   ],
+   [
+    "W1",
+    "It was after the meeting.",
+    "B"
+   ],
+   [
+    "W1",
+    "Do you have the latest figures?",
+    "C"
+   ]
+  ]
+ },
+ {
+  "id": "p3-1",
+  "segs": [
+   [
+    "W1",
+    "Hello, this is Dana Miller. I ordered an office chair from your store on Monday, and I’d like to change the delivery address."
+   ],
+   [
+    "M2",
+    "Certainly. Could I have your order number, please?"
+   ],
+   [
+    "W1",
+    "It’s 4 7 1 9. We’re moving to a new building this weekend, so I’d like the chair sent there instead."
+   ],
+   [
+    "M2",
+    "Let me check. I’m afraid it has already left our warehouse. However, I can contact the driver and ask him to hold it until you’re settled in."
+   ],
+   [
+    "W1",
+    "That would be great. We’ll be in the new office from Tuesday."
+   ],
+   [
+    "M2",
+    "All right. I’ll send you an e-mail once I’ve confirmed the new date with him."
+   ],
+   [
+    "W3",
+    "Why is the woman calling?"
+   ],
+   [
+    "W3",
+    "What problem does the man mention?"
+   ],
+   [
+    "W3",
+    "What will the man most likely do next?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-2",
+  "segs": [
+   [
+    "M1",
+    "Hi, Priya. Are you still using the training room this afternoon?"
+   ],
+   [
+    "W2",
+    "Yes, until four. I’m showing the new hires how to use our accounting software. Why?"
+   ],
+   [
+    "M1",
+    "I need a quiet place for a video interview at three thirty. Every other room is booked."
+   ],
+   [
+    "W2",
+    "What about Mr. Tanaka’s office? He’s visiting the factory all day."
+   ],
+   [
+    "M1",
+    "That could work. Do you think he’d mind?"
+   ],
+   [
+    "W2",
+    "I doubt it, but you should send him a quick message to be safe. He usually replies right away."
+   ],
+   [
+    "W3",
+    "What is the woman doing this afternoon?"
+   ],
+   [
+    "W3",
+    "What does the woman suggest?"
+   ],
+   [
+    "W3",
+    "What does the woman say about Mr. Tanaka?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-3",
+  "segs": [
+   [
+    "W2",
+    "Thanks for coming to look at the restaurant, Marco. As you can see, the dining area feels rather dark."
+   ],
+   [
+    "M1",
+    "I agree. I’d recommend replacing this wall with large glass doors. They’d open onto the garden, so you could add outdoor tables, too."
+   ],
+   [
+    "W2",
+    "I love that! But I’m worried about the cost. And we can’t afford to close for more than a week."
+   ],
+   [
+    "M1",
+    "We could do the work in January. That’s your slow season, isn’t it? I’ll draw up two plans at different prices."
+   ],
+   [
+    "W2",
+    "Perfect. Could I see them before the fifteenth? I’m meeting my business partner that day."
+   ],
+   [
+    "W3",
+    "Who most likely is the man?"
+   ],
+   [
+    "W3",
+    "What is the woman concerned about?"
+   ],
+   [
+    "W3",
+    "What does the woman ask to do before the fifteenth?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-4",
+  "segs": [
+   [
+    "M2",
+    "Elena, have you filled out the application for the trade expo? The deadline is Friday."
+   ],
+   [
+    "W1",
+    "Almost. I just need to choose a booth size. Last year we had a small one, and it was so crowded that visitors couldn’t see our samples."
+   ],
+   [
+    "M2",
+    "Right. But a corner booth is beyond our budget. We were given up to 500 dollars this time."
+   ],
+   [
+    "W1",
+    "Then there’s only one option that’s bigger than last year’s. I’ll put that on the form."
+   ],
+   [
+    "M2",
+    "Good. By the way, have we decided who’s going to work at the booth?"
+   ],
+   [
+    "W1",
+    "Not yet. I’ll ask for volunteers at tomorrow’s staff meeting."
+   ],
+   [
+    "W3",
+    "What problem did the speakers have last year?"
+   ],
+   [
+    "W3",
+    "Look at the graphic. How much will the speakers most likely pay?"
+   ],
+   [
+    "W3",
+    "What does the woman say she will do tomorrow?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-5",
+  "segs": [
+   [
+    "W1",
+    "Hey, is anyone else having trouble with the scheduling app? It keeps closing by itself."
+   ],
+   [
+    "M1",
+    "Mine’s fine. Did you install the update that came out last night?"
+   ],
+   [
+    "W1",
+    "No, I didn’t see any notice about it."
+   ],
+   [
+    "M2",
+    "It went out by e-mail around midnight. I had the same trouble this morning, and updating the app fixed it."
+   ],
+   [
+    "W1",
+    "OK, I’ll try that. I have to post next week’s shifts by noon."
+   ],
+   [
+    "M2",
+    "It takes about twenty minutes. If you’re in a hurry, you can use my computer."
+   ],
+   [
+    "W3",
+    "What is the conversation mainly about?"
+   ],
+   [
+    "W3",
+    "What does the woman need to do by noon?"
+   ],
+   [
+    "W3",
+    "What does one of the men offer the woman?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-6",
+  "segs": [
+   [
+    "M1",
+    "Lakeside Clinic, how may I help you?"
+   ],
+   [
+    "W2",
+    "Hello. I have an appointment for a health check on Thursday at nine, but something’s come up at work. Could I move it to the afternoon?"
+   ],
+   [
+    "M1",
+    "I’m sorry, health checks are only done in the morning because you can’t eat beforehand. We do have an opening on Friday at eight thirty."
+   ],
+   [
+    "W2",
+    "Friday’s fine. Do I need to bring anything?"
+   ],
+   [
+    "M1",
+    "Just your insurance card and the form we mailed you. Please fill it out at home. It’ll save you time at the front desk."
+   ],
+   [
+    "W3",
+    "Why does the woman want to change her appointment?"
+   ],
+   [
+    "W3",
+    "According to the man, why are health checks held in the morning?"
+   ],
+   [
+    "W3",
+    "What is the woman asked to do at home?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-7",
+  "segs": [
+   [
+    "W1",
+    "Did you see the results of our online campaign? Website visits went up by forty percent."
+   ],
+   [
+    "M2",
+    "I did. But sales barely changed. People click on the ad, look around, and leave."
+   ],
+   [
+    "W1",
+    "Maybe the checkout page is the issue. Customers have to create an account before they can buy anything."
+   ],
+   [
+    "M2",
+    "You may be right. I hate doing that myself. Let’s ask the web team if guests can check out without one."
+   ],
+   [
+    "W1",
+    "I’m having lunch with their manager today. I’ll bring it up then."
+   ],
+   [
+    "W3",
+    "What does the man say about the campaign?"
+   ],
+   [
+    "W3",
+    "Why does the man say, “I hate doing that myself”?"
+   ],
+   [
+    "W3",
+    "What will the woman do today?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-8",
+  "segs": [
+   [
+    "W2",
+    "Hello. I’m supposed to fly to Chicago, but the board says my flight has been canceled."
+   ],
+   [
+    "M1",
+    "I’m sorry about that. There’s a problem with the aircraft. I can put you on a flight tomorrow morning at no charge."
+   ],
+   [
+    "W2",
+    "Actually, I have to be at a client meeting tonight. Is there any other way?"
+   ],
+   [
+    "M1",
+    "Let’s see. You could take the 4:05 flight and connect from there. You’d arrive at nine."
+   ],
+   [
+    "W2",
+    "That’s cutting it close, but I’ll take it. What about the suitcase I’ve already checked?"
+   ],
+   [
+    "M1",
+    "It’ll be transferred automatically. Here’s your new boarding pass, and a voucher for lunch."
+   ],
+   [
+    "W3",
+    "What is the cause of the cancellation?"
+   ],
+   [
+    "W3",
+    "Look at the graphic. Where will the woman go first?"
+   ],
+   [
+    "W3",
+    "What does the man give the woman?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-9",
+  "segs": [
+   [
+    "M2",
+    "Good morning. I’m Kevin Park. Today’s my first day in the research department."
+   ],
+   [
+    "W1",
+    "Welcome, Kevin! I’m Laura from human resources. Here’s your ID badge. You’ll need it to enter the lab."
+   ],
+   [
+    "M2",
+    "Thank you. Should I go up to the lab now?"
+   ],
+   [
+    "W1",
+    "Not just yet. Everyone starts with a safety orientation. Olivia here will take you."
+   ],
+   [
+    "W2",
+    "Hi, Kevin. It’s about an hour, and then we’ll tour the building. Did you bring your signed contract?"
+   ],
+   [
+    "M2",
+    "I did, but I left it in my car. I’ll run and get it."
+   ],
+   [
+    "W3",
+    "Where does the man most likely work?"
+   ],
+   [
+    "W3",
+    "What will the man do first at work?"
+   ],
+   [
+    "W3",
+    "What will the man get from his car?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-10",
+  "segs": [
+   [
+    "W2",
+    "Daniel, how’s the article on electric buses coming along?"
+   ],
+   [
+    "M2",
+    "It’s nearly done. I’m just waiting for a photo from the city transport office. They promised it by yesterday."
+   ],
+   [
+    "W2",
+    "We send the magazine to the printer on Wednesday. If the photo doesn’t arrive, could we use a chart instead?"
+   ],
+   [
+    "M2",
+    "Good thinking. I have figures showing how much fuel the city has saved. I’ll make one this afternoon, just in case."
+   ],
+   [
+    "W2",
+    "Great. And please keep it under 800 words. The last piece had to be cut quite a bit."
+   ],
+   [
+    "W3",
+    "What industry do the speakers most likely work in?"
+   ],
+   [
+    "W3",
+    "What is the man waiting for?"
+   ],
+   [
+    "W3",
+    "What does the woman remind the man about?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-11",
+  "segs": [
+   [
+    "M1",
+    "Hi, Grace. I’ve been going over our expenses. We spent twice as much on paper and ink this quarter as we did last quarter."
+   ],
+   [
+    "W1",
+    "Really? It might be because of the client packets. We print about fifty a week."
+   ],
+   [
+    "M1",
+    "Could we send those electronically? Most clients read them on a screen anyway."
+   ],
+   [
+    "W1",
+    "Some prefer paper. How about asking each client which they’d like? I could add a question to the registration form."
+   ],
+   [
+    "M1",
+    "Let’s do that. If it goes well, I’ll recommend it to the other branches."
+   ],
+   [
+    "W3",
+    "What are the speakers mainly discussing?"
+   ],
+   [
+    "W3",
+    "What does the woman say about some clients?"
+   ],
+   [
+    "W3",
+    "What does the woman offer to do?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-12",
+  "segs": [
+   [
+    "W1",
+    "Good afternoon. I’m planning a sales conference for our company, and I’d like to reserve a room for October 12."
+   ],
+   [
+    "M1",
+    "Thank you for considering us. How many people are you expecting?"
+   ],
+   [
+    "W1",
+    "Originally 40, but our overseas team is joining now, so about 70."
+   ],
+   [
+    "M1",
+    "We have a room that will be just right. It has a built-in sound system, and the rental includes coffee service."
+   ],
+   [
+    "W1",
+    "Nice. Is there parking on-site?"
+   ],
+   [
+    "M1",
+    "There is, but it’s being repaired until November. The garage across the street will give your guests a discount if they show our card."
+   ],
+   [
+    "W3",
+    "Why has the number of participants increased?"
+   ],
+   [
+    "W3",
+    "Look at the graphic. Which room will the man most likely recommend?"
+   ],
+   [
+    "W3",
+    "What does the man say about the parking area?"
+   ]
+  ]
+ },
+ {
+  "id": "p3-13",
+  "segs": [
+   [
+    "M2",
+    "Hi. I bought this jacket here last week, but the zipper is already stuck. I’d like to exchange it."
+   ],
+   [
+    "W2",
+    "I’m sorry to hear that. Do you have your receipt?"
+   ],
+   [
+    "M2",
+    "I paid with my store card. Can you look it up that way?"
+   ],
+   [
+    "W2",
+    "Yes, here it is. Hmm, we’ve sold out of this one in medium. Our Westgate store has two left. I could have one sent to your home."
+   ],
+   [
+    "M2",
+    "I’m leaving for a ski trip on Friday, so I’d rather pick it up today."
+   ],
+   [
+    "W2",
+    "In that case, I’ll call and ask them to set one aside for you."
+   ],
+   [
+    "W3",
+    "What is the problem with the jacket?"
+   ],
+   [
+    "W3",
+    "How will the woman find the purchase record?"
+   ],
+   [
+    "W3",
+    "What will the man probably do today?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-1",
+  "segs": [
+   [
+    "M1",
+    "Hello, Ms. Carter. This is Paul from Greenfield Auto Repair."
+   ],
+   [
+    "M1",
+    "We’ve finished checking your van, and the brakes are in good shape."
+   ],
+   [
+    "M1",
+    "However, the battery is quite old, and it probably won’t last through the winter."
+   ],
+   [
+    "M1",
+    "I’d suggest replacing it now. We have one in stock for 120 dollars, and it would only take half an hour."
+   ],
+   [
+    "M1",
+    "Please call me back by five today and let me know if you’d like us to go ahead."
+   ],
+   [
+    "M1",
+    "If we do it this afternoon, your van will still be ready tomorrow morning, as planned. Thank you."
+   ],
+   [
+    "W3",
+    "What does the speaker recommend?"
+   ],
+   [
+    "W3",
+    "What is the listener asked to do by five o’clock?"
+   ],
+   [
+    "W3",
+    "When will the van be ready?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-2",
+  "segs": [
+   [
+    "W2",
+    "Attention, visitors. The Riverside Museum of Design will be closing in thirty minutes."
+   ],
+   [
+    "W2",
+    "Please begin making your way to the main exit on the ground floor."
+   ],
+   [
+    "W2",
+    "If you left a coat or a bag at the cloakroom, please collect it before six o’clock, as items cannot be kept overnight."
+   ],
+   [
+    "W2",
+    "The gift shop will remain open for one hour after the galleries close, and all posters are half price today."
+   ],
+   [
+    "W2",
+    "Don’t forget that our new exhibition on chairs from around the world opens this Saturday."
+   ],
+   [
+    "W2",
+    "Members can see it a day early. To become a member, speak to any member of staff at the information desk."
+   ],
+   [
+    "W3",
+    "What are visitors reminded to do?"
+   ],
+   [
+    "W3",
+    "What does the speaker say about the gift shop?"
+   ],
+   [
+    "W3",
+    "What benefit do members receive?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-3",
+  "segs": [
+   [
+    "M2",
+    "Welcome to Solena Chocolates. I’m Henry, and I’ll be showing you around our factory this morning."
+   ],
+   [
+    "M2",
+    "Before we start, please put on the hats and shoe covers on the table. Everyone who enters the production area has to wear them."
+   ],
+   [
+    "M2",
+    "First, we’ll see how the beans are roasted. Then we’ll watch the chocolate being poured into molds."
+   ],
+   [
+    "M2",
+    "Normally we would finish in the packaging area, but a new machine is being installed there today."
+   ],
+   [
+    "M2",
+    "Instead, we’ll visit our test kitchen, where you can try flavors that aren’t in stores yet."
+   ],
+   [
+    "M2",
+    "I think you’re getting the better deal."
+   ],
+   [
+    "W3",
+    "What are the listeners asked to do first?"
+   ],
+   [
+    "W3",
+    "Why has the tour been changed?"
+   ],
+   [
+    "W3",
+    "What does the speaker mean when he says, “I think you’re getting the better deal”?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-4",
+  "segs": [
+   [
+    "W1",
+    "Good morning. This is Nina Lopez with your traffic update on Radio 88."
+   ],
+   [
+    "W1",
+    "Highway 6 is moving slowly in both directions because of the marathon downtown."
+   ],
+   [
+    "W1",
+    "Several streets around City Hall will be closed until two o’clock, so drivers should use the Harbor Bridge instead."
+   ],
+   [
+    "W1",
+    "If you’re planning to watch the race, the best choice is the subway. Trains are running every four minutes this morning."
+   ],
+   [
+    "W1",
+    "Organizers are expecting more than nine thousand runners, the largest number in the event’s history."
+   ],
+   [
+    "W1",
+    "Stay with us. Up next, Tom Baker talks to last year’s winner about how she prepared for today."
+   ],
+   [
+    "W3",
+    "What is causing the traffic problem?"
+   ],
+   [
+    "W3",
+    "What does the speaker recommend for people watching the event?"
+   ],
+   [
+    "W3",
+    "What will listeners hear next?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-5",
+  "segs": [
+   [
+    "W2",
+    "Thanks for joining, everyone. Let’s look at the survey results from our cafés."
+   ],
+   [
+    "W2",
+    "As you can see, one complaint is much more common than the others, but the new ordering app will take care of that when it launches in June."
+   ],
+   [
+    "W2",
+    "So today I’d like to focus on the second one on the list."
+   ],
+   [
+    "W2",
+    "We can’t change our rents, but we can change our suppliers."
+   ],
+   [
+    "W2",
+    "Raj has found a local bakery that charges fifteen percent less than the company we use now."
+   ],
+   [
+    "W2",
+    "He’s brought some of their bread with him, so please try it and write down what you think."
+   ],
+   [
+    "W3",
+    "What will happen in June?"
+   ],
+   [
+    "W3",
+    "Look at the graphic. Which complaint does the speaker want to discuss?"
+   ],
+   [
+    "W3",
+    "What are the listeners asked to do?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-6",
+  "segs": [
+   [
+    "M1",
+    "Good evening, and welcome to the annual Small Business Awards."
+   ],
+   [
+    "M1",
+    "Our first speaker tonight is Amara Osei, the founder of Loop Bags."
+   ],
+   [
+    "M1",
+    "Ms. Osei began by sewing bags from old sails in her parents’ garage. Today, her company employs sixty people and sells in twelve countries."
+   ],
+   [
+    "M1",
+    "She is also known for her free weekend classes, where she teaches young people how to start a business of their own."
+   ],
+   [
+    "M1",
+    "Tonight, she’ll share what she learned from her first big mistake."
+   ],
+   [
+    "M1",
+    "There will be time for questions afterward, so please hold them until then. Ms. Osei, the stage is yours."
+   ],
+   [
+    "W3",
+    "What does Ms. Osei’s company make?"
+   ],
+   [
+    "W3",
+    "What does Ms. Osei do on weekends?"
+   ],
+   [
+    "W3",
+    "What are the listeners asked to do?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-7",
+  "segs": [
+   [
+    "W1",
+    "Do you want to speak with confidence at work? Then try ClearVoice, the online course designed for busy professionals."
+   ],
+   [
+    "W1",
+    "Each lesson is only ten minutes long, so you can practice on the train or during lunch."
+   ],
+   [
+    "W1",
+    "What makes ClearVoice different? After every lesson, a real coach listens to your recording and sends you personal advice within a day."
+   ],
+   [
+    "W1",
+    "Thousands of users have already improved their presentations with us."
+   ],
+   [
+    "W1",
+    "Sign up before the end of March and your first month is free."
+   ],
+   [
+    "W1",
+    "Visit our Web site to watch a sample lesson today."
+   ],
+   [
+    "W3",
+    "What is being advertised?"
+   ],
+   [
+    "W3",
+    "According to the speaker, what is special about the service?"
+   ],
+   [
+    "W3",
+    "How can listeners receive a free month?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-8",
+  "segs": [
+   [
+    "M2",
+    "Good morning, everyone. This is a message from building management."
+   ],
+   [
+    "M2",
+    "On Sunday, electricians will be upgrading the power supply, and there will be no electricity from eight until noon."
+   ],
+   [
+    "M2",
+    "If you’re planning to come in that day, please note that the elevators and the automatic doors won’t work. You’ll need to use the side entrance."
+   ],
+   [
+    "M2",
+    "Also, before you leave on Friday, please unplug your computers and empty the refrigerators in the kitchens."
+   ],
+   [
+    "M2",
+    "Last time, we threw away a lot of food."
+   ],
+   [
+    "M2",
+    "If you have equipment that can’t be switched off, please contact us by Thursday so that we can arrange a generator."
+   ],
+   [
+    "W3",
+    "What will take place on Sunday?"
+   ],
+   [
+    "W3",
+    "Why does the speaker say, “Last time, we threw away a lot of food”?"
+   ],
+   [
+    "W3",
+    "Who should contact building management by Thursday?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-9",
+  "segs": [
+   [
+    "W1",
+    "Good morning, and I hope you all slept well. Here’s a quick word about today’s plans."
+   ],
+   [
+    "W1",
+    "It’ll be windy until noon, so the captain has asked us to switch two activities."
+   ],
+   [
+    "W1",
+    "We’ll go to the market in the morning and get on the boat at three, when the sea should be calm."
+   ],
+   [
+    "W1",
+    "Everything else stays the same. Lunch is still at one, and I recommend the grilled fish."
+   ],
+   [
+    "W1",
+    "The streets in the Old Town are steep and uneven, so please wear comfortable shoes."
+   ],
+   [
+    "W1",
+    "We’ll meet here in the lobby in fifteen minutes."
+   ],
+   [
+    "W3",
+    "Why has the schedule been changed?"
+   ],
+   [
+    "W3",
+    "Look at the graphic. What time will the listeners visit the market?"
+   ],
+   [
+    "W3",
+    "What does the speaker advise the listeners to do?"
+   ]
+  ]
+ },
+ {
+  "id": "p4-10",
+  "segs": [
+   [
+    "M1",
+    "Good morning, team. I have some exciting news about our delivery service."
+   ],
+   [
+    "M1",
+    "Starting next month, customers in the city center will be able to receive their groceries within two hours."
+   ],
+   [
+    "M1",
+    "To make this possible, we’re leasing twenty electric bikes. They’re cheaper to run than vans, and they don’t get stuck in traffic."
+   ],
+   [
+    "M1",
+    "I know some of you are wondering whether we’ll need more riders. We will."
+   ],
+   [
+    "M1",
+    "We’d like to offer the positions to current staff first, so if you’re interested, talk to your supervisor this week."
+   ],
+   [
+    "M1",
+    "Riders will be paid for a full day of training, including road safety."
+   ],
+   [
+    "W3",
+    "What kind of business does the speaker most likely work for?"
+   ],
+   [
+    "W3",
+    "What advantage of the bikes does the speaker mention?"
+   ],
+   [
+    "W3",
+    "What should interested employees do this week?"
+   ]
+  ]
+ },
+ {
+  "id": "sA1",
+  "segs": [
+   [
+    "W1",
+    "Welcome to Bellwood Garden Center. This weekend only, all trees, shrubs, and indoor plants are twenty percent off. If you need advice, our experienced staff will be happy to help you choose the right plant for your home. And don’t forget to visit our new café, where you can enjoy fresh coffee surrounded by flowers."
+   ]
+  ]
+ },
+ {
+  "id": "sA2",
+  "segs": [
+   [
+    "W1",
+    "Thank you for calling the Parkside Theater. Tickets for tonight’s concert are sold out. However, a small number of seats are still available for Thursday, Friday, and Saturday. To reserve your seats, please press one. For directions, parking, or information about upcoming shows, please stay on the line."
+   ]
+  ]
+ },
+ {
+  "id": "sA3",
+  "segs": [
+   [
+    "M1",
+    "This picture was taken at a café. In the middle, a waiter is carrying a tray with some drinks on it. On the left, a woman and a man are sitting across from each other at a table. The woman is holding a cup, and they seem to be enjoying a conversation. In the background, I can see some shelves and hanging lights. It looks like a relaxing place."
+   ]
+  ]
+ },
+ {
+  "id": "sA4",
+  "segs": [
+   [
+    "M1",
+    "This is a scene at an airport. Several travelers are waiting near a large window. A woman on the left is sitting and reading a book, and there is a suitcase next to her. A man on the right is standing and looking up at the departure board. Outside the window, there is an airplane. I think they are waiting to board their flight."
+   ]
+  ]
+ },
+ {
+  "id": "sA5",
+  "segs": [
+   [
+    "W2",
+    "Imagine that a travel magazine is doing research in your country. You have agreed to answer some questions about hotels."
+   ],
+   [
+    "W2",
+    "How often do you stay at hotels, and who do you usually go with?"
+   ],
+   [
+    "M1",
+    "I stay at hotels about three times a year. I usually go with my family because we like visiting hot springs together."
+   ]
+  ]
+ },
+ {
+  "id": "sA6",
+  "segs": [
+   [
+    "W2",
+    "When was the last time you stayed at a hotel, and where was it?"
+   ],
+   [
+    "M1",
+    "The last time I stayed at a hotel was in August. It was in Hiroshima, and it was very close to the station."
+   ]
+  ]
+ },
+ {
+  "id": "sA7",
+  "segs": [
+   [
+    "W2",
+    "What is the most important thing to you when you choose a hotel: price, location, or service? Why?"
+   ],
+   [
+    "M1",
+    "The most important thing to me is location. First, when I travel, I want to spend my time sightseeing, not riding trains. If the hotel is near the station, I can go out early and come back easily. Also, I often carry heavy bags, so a short walk is very helpful. That is why I always check the map first."
+   ]
+  ]
+ },
+ {
+  "id": "sA8",
+  "segs": [
+   [
+    "W2",
+    "Hello, I’m interested in the marketing workshop. I’d like to ask a few questions."
+   ],
+   [
+    "W2",
+    "Where will the workshop be held, and what time does registration begin?"
+   ],
+   [
+    "M1",
+    "It will be held at the Seaview Center, in Room 210. Registration begins at nine thirty in the morning."
+   ]
+  ]
+ },
+ {
+  "id": "sA9",
+  "segs": [
+   [
+    "W2",
+    "I heard that lunch is not included in the fee. Is that right?"
+   ],
+   [
+    "M1",
+    "Actually, that’s not correct. Lunch is included in the fee, and it will be served at twelve thirty."
+   ]
+  ]
+ },
+ {
+  "id": "sA10",
+  "segs": [
+   [
+    "W2",
+    "Could you tell me about the talks that will be given during the day?"
+   ],
+   [
+    "M1",
+    "Sure. There will be two talks. The first one is at ten o’clock. Maria Santos will give a talk called “Know Your Customers.” The second one is at one thirty in the afternoon. James Cole will talk about using video on a small budget. After that, there will be a question-and-answer session at three."
+   ]
+  ]
+ },
+ {
+  "id": "sA11",
+  "segs": [
+   [
+    "M1",
+    "I agree that it is better for new employees to learn by doing real work. I have two reasons. First, people remember things better when they actually use them. For example, when I started my part-time job at a store, I read a long manual, but I forgot most of it. However, after I served real customers for a week, I could do everything without thinking. Second, real work teaches us how to communicate. In a training course, there is always one right answer, but real customers and coworkers are all different. By working with them, new employees learn how to ask for help and solve problems. For these reasons, I think learning by doing real work is better."
+   ]
+  ]
+ },
+ {
+  "id": "sB1",
+  "segs": [
+   [
+    "M2",
+    "Good evening, and here is your local weather. Tomorrow will begin with clouds, light rain, and cool temperatures. By early afternoon, however, the sky should clear, and we can expect plenty of sunshine. If you are planning to visit the harbor festival, it would be a good idea to bring an umbrella in the morning."
+   ]
+  ]
+ },
+ {
+  "id": "sB2",
+  "segs": [
+   [
+    "M2",
+    "Attention, passengers. The nine fifteen train to Riverton has been delayed because of a signal problem. We expect it to arrive in approximately twenty minutes. Passengers traveling to Riverton, Eastlake, or Fairview may also take the express bus from the north exit. We apologize for the inconvenience."
+   ]
+  ]
+ },
+ {
+  "id": "sB3",
+  "segs": [
+   [
+    "W1",
+    "This picture shows a park on a sunny day. In the foreground, two people are sitting on a blanket and having a picnic. There is a basket between them. On the right, a man is walking his dog along a path. In the background, I can see some trees and a bench. Everyone seems to be having a good time."
+   ]
+  ]
+ },
+ {
+  "id": "sB4",
+  "segs": [
+   [
+    "W1",
+    "This is a picture of a restaurant kitchen. Two chefs are working together. The chef on the left is cutting some vegetables on a board. The one on the right is stirring something in a large pot. Both of them are wearing white hats and aprons. On the wall behind them, some pans are hanging. They look very busy."
+   ]
+  ]
+ },
+ {
+  "id": "sB5",
+  "segs": [
+   [
+    "M2",
+    "Imagine that a British marketing company is doing a survey in your country. You have agreed to answer some questions about shopping for food."
+   ],
+   [
+    "M2",
+    "How far is the nearest supermarket from your home, and how do you get there?"
+   ],
+   [
+    "W1",
+    "The nearest supermarket is about ten minutes from my home. I usually go there by bicycle."
+   ]
+  ]
+ },
+ {
+  "id": "sB6",
+  "segs": [
+   [
+    "M2",
+    "What day of the week do you usually buy food, and why?"
+   ],
+   [
+    "W1",
+    "I usually buy food on Sundays because I have more free time then. I also like to prepare meals for the week."
+   ]
+  ]
+ },
+ {
+  "id": "sB7",
+  "segs": [
+   [
+    "M2",
+    "Do you think you will buy more food online in the future? Why or why not?"
+   ],
+   [
+    "W1",
+    "Yes, I think I will buy more food online in the future. First, it saves time. I work until late, so it is difficult to go to a store on weekdays. Second, heavy things such as rice and water can be delivered to my door. I still want to choose fresh fish myself, but for most things, online shopping is more convenient."
+   ]
+  ]
+ },
+ {
+  "id": "sB8",
+  "segs": [
+   [
+    "M2",
+    "Hi, this is Helen Brooks. I don’t have my itinerary with me, so I’d like to check a few things."
+   ],
+   [
+    "M2",
+    "What time do I leave Denver on Monday, and what is my flight number?"
+   ],
+   [
+    "W1",
+    "You will leave Denver at eight forty in the morning on Monday. Your flight number is three sixteen."
+   ]
+  ]
+ },
+ {
+  "id": "sB9",
+  "segs": [
+   [
+    "M2",
+    "I believe my flight back on Wednesday is at seven thirty. Is that correct?"
+   ],
+   [
+    "W1",
+    "I’m sorry, but the time has been changed. Your flight will leave Dallas at nine fifteen in the morning."
+   ]
+  ]
+ },
+ {
+  "id": "sB10",
+  "segs": [
+   [
+    "M2",
+    "Can you give me all the details of my schedule for Tuesday?"
+   ],
+   [
+    "W1",
+    "Of course. You have two things on Tuesday. First, at ten in the morning, you will have a tour of the new distribution center. Then, at six thirty in the evening, you will have dinner with the Dallas sales team. That’s everything for Tuesday."
+   ]
+  ]
+ },
+ {
+  "id": "sB11",
+  "segs": [
+   [
+    "W1",
+    "I prefer to work for a small company. There are two main reasons. First, employees at a small company can try many kinds of jobs. For example, my friend works for a company with only fifteen people. She designs products, talks to customers, and even plans events. In a large company, she would probably do only one of these. Second, it is easier to share ideas. In a small company, you can speak directly to the president, and good ideas are used quickly. Large companies may offer higher salaries, but I think growing as a worker is more important, especially when you are young. For these reasons, I prefer a small company."
+   ]
+  ]
+ },
+ {
+  "id": "v1",
+  "segs": [
+   [
+    "W1",
+    "applicant"
+   ],
+   [
+    "W1",
+    "Each applicant must submit two letters of recommendation."
+   ],
+   [
+    "M2",
+    "candidate"
+   ],
+   [
+    "M2",
+    "We invited three candidates for a second interview."
+   ],
+   [
+    "W2",
+    "résumé"
+   ],
+   [
+    "W2",
+    "Please attach your résumé to the online form."
+   ],
+   [
+    "M1",
+    "qualified"
+   ],
+   [
+    "M1",
+    "She is highly qualified for the position."
+   ],
+   [
+    "W1",
+    "hire"
+   ],
+   [
+    "W1",
+    "The firm plans to hire ten engineers this year."
+   ],
+   [
+    "M2",
+    "recruit"
+   ],
+   [
+    "M2",
+    "We recruit new staff every spring."
+   ],
+   [
+    "W2",
+    "employee"
+   ],
+   [
+    "W2",
+    "Every employee receives a free health check."
+   ],
+   [
+    "M1",
+    "supervisor"
+   ],
+   [
+    "M1",
+    "Ask your supervisor before changing your shift."
+   ],
+   [
+    "W1",
+    "promotion"
+   ],
+   [
+    "W1",
+    "Her promotion to manager was announced on Monday."
+   ],
+   [
+    "M2",
+    "transfer"
+   ],
+   [
+    "M2",
+    "He was transferred to the Nagoya branch."
+   ],
+   [
+    "W2",
+    "resign"
+   ],
+   [
+    "W2",
+    "The director resigned for personal reasons."
+   ],
+   [
+    "M1",
+    "retire"
+   ],
+   [
+    "M1",
+    "Mr. Hall will retire after thirty years with us."
+   ],
+   [
+    "W1",
+    "benefits"
+   ],
+   [
+    "W1",
+    "The job offers good benefits, including paid leave."
+   ],
+   [
+    "M2",
+    "evaluate"
+   ],
+   [
+    "M2",
+    "Managers evaluate staff performance twice a year."
+   ],
+   [
+    "W2",
+    "appoint"
+   ],
+   [
+    "W2",
+    "Ms. Ortiz was appointed head of sales."
+   ],
+   [
+    "M1",
+    "personnel"
+   ],
+   [
+    "M1",
+    "Only authorized personnel may enter this room."
+   ],
+   [
+    "W1",
+    "colleague"
+   ],
+   [
+    "W1",
+    "A colleague helped me finish the slides."
+   ],
+   [
+    "M2",
+    "requirement"
+   ],
+   [
+    "M2",
+    "A driver’s license is a requirement for this job."
+   ],
+   [
+    "W2",
+    "probation"
+   ],
+   [
+    "W2",
+    "New hires are on probation for three months."
+   ],
+   [
+    "M1",
+    "workforce"
+   ],
+   [
+    "M1",
+    "The company doubled its workforce in two years."
+   ]
+  ]
+ },
+ {
+  "id": "v2",
+  "segs": [
+   [
+    "W1",
+    "agenda"
+   ],
+   [
+    "W1",
+    "The agenda for the meeting has been sent out."
+   ],
+   [
+    "M2",
+    "attend"
+   ],
+   [
+    "M2",
+    "Over fifty people attended the seminar."
+   ],
+   [
+    "W2",
+    "postpone"
+   ],
+   [
+    "W2",
+    "The meeting was postponed until Thursday."
+   ],
+   [
+    "M1",
+    "schedule"
+   ],
+   [
+    "M1",
+    "The interview is scheduled for two o’clock."
+   ],
+   [
+    "W1",
+    "conduct"
+   ],
+   [
+    "W1",
+    "We will conduct a survey next month."
+   ],
+   [
+    "M2",
+    "minutes"
+   ],
+   [
+    "M2",
+    "Who is taking the minutes today?"
+   ],
+   [
+    "W2",
+    "proposal"
+   ],
+   [
+    "W2",
+    "The board accepted our proposal."
+   ],
+   [
+    "M1",
+    "consensus"
+   ],
+   [
+    "M1",
+    "The team reached a consensus on the design."
+   ],
+   [
+    "W1",
+    "deadline"
+   ],
+   [
+    "W1",
+    "We must meet the deadline for the report."
+   ],
+   [
+    "M2",
+    "assign"
+   ],
+   [
+    "M2",
+    "The project was assigned to Mr. Kato."
+   ],
+   [
+    "W2",
+    "submit"
+   ],
+   [
+    "W2",
+    "Please submit your expense report by Friday."
+   ],
+   [
+    "M1",
+    "distribute"
+   ],
+   [
+    "M1",
+    "Copies were distributed before the talk."
+   ],
+   [
+    "W1",
+    "equipment"
+   ],
+   [
+    "W1",
+    "The office equipment is checked every month."
+   ],
+   [
+    "M2",
+    "supplies"
+   ],
+   [
+    "M2",
+    "Office supplies are kept in this cabinet."
+   ],
+   [
+    "W2",
+    "install"
+   ],
+   [
+    "W2",
+    "A new printer was installed yesterday."
+   ],
+   [
+    "M1",
+    "maintenance"
+   ],
+   [
+    "M1",
+    "The server is down for maintenance."
+   ],
+   [
+    "W1",
+    "headquarters"
+   ],
+   [
+    "W1",
+    "The company moved its headquarters to Kobe."
+   ],
+   [
+    "M2",
+    "branch"
+   ],
+   [
+    "M2",
+    "Our Osaka branch opened last year."
+   ],
+   [
+    "W2",
+    "department"
+   ],
+   [
+    "W2",
+    "Which department do you work in?"
+   ],
+   [
+    "M1",
+    "convene"
+   ],
+   [
+    "M1",
+    "The committee will convene again in May."
+   ]
+  ]
+ },
+ {
+  "id": "v3",
+  "segs": [
+   [
+    "W1",
+    "contract"
+   ],
+   [
+    "W1",
+    "Both sides signed the contract on Monday."
+   ],
+   [
+    "M2",
+    "agreement"
+   ],
+   [
+    "M2",
+    "They reached an agreement after long talks."
+   ],
+   [
+    "W2",
+    "negotiate"
+   ],
+   [
+    "W2",
+    "We negotiated a lower price with the supplier."
+   ],
+   [
+    "M1",
+    "terms"
+   ],
+   [
+    "M1",
+    "Read the terms of the lease carefully."
+   ],
+   [
+    "W1",
+    "expire"
+   ],
+   [
+    "W1",
+    "My passport will expire in June."
+   ],
+   [
+    "M2",
+    "renew"
+   ],
+   [
+    "M2",
+    "You can renew your membership online."
+   ],
+   [
+    "W2",
+    "valid"
+   ],
+   [
+    "W2",
+    "This coupon is valid until December 31."
+   ],
+   [
+    "M1",
+    "comply"
+   ],
+   [
+    "M1",
+    "All products must comply with safety rules."
+   ],
+   [
+    "W1",
+    "regulation"
+   ],
+   [
+    "W1",
+    "New regulations apply to food labels."
+   ],
+   [
+    "M2",
+    "policy"
+   ],
+   [
+    "M2",
+    "Our return policy is printed on the receipt."
+   ],
+   [
+    "W2",
+    "authorize"
+   ],
+   [
+    "W2",
+    "Only the manager can authorize a refund."
+   ],
+   [
+    "M1",
+    "approve"
+   ],
+   [
+    "M1",
+    "The budget was approved yesterday."
+   ],
+   [
+    "W1",
+    "confidential"
+   ],
+   [
+    "W1",
+    "Please keep this information confidential."
+   ],
+   [
+    "M2",
+    "mandatory"
+   ],
+   [
+    "M2",
+    "Attendance at the safety course is mandatory."
+   ],
+   [
+    "W2",
+    "obligation"
+   ],
+   [
+    "W2",
+    "You are under no obligation to buy anything."
+   ],
+   [
+    "M1",
+    "signature"
+   ],
+   [
+    "M1",
+    "The form requires your signature on page two."
+   ],
+   [
+    "W1",
+    "document"
+   ],
+   [
+    "W1",
+    "Please scan this document and send it to me."
+   ],
+   [
+    "M2",
+    "enclose"
+   ],
+   [
+    "M2",
+    "I have enclosed a copy of the invoice."
+   ],
+   [
+    "W2",
+    "party"
+   ],
+   [
+    "W2",
+    "Either party may end the contract."
+   ],
+   [
+    "M1",
+    "liable"
+   ],
+   [
+    "M1",
+    "The store is not liable for lost items."
+   ]
+  ]
+ },
+ {
+  "id": "v4",
+  "segs": [
+   [
+    "W1",
+    "invoice"
+   ],
+   [
+    "W1",
+    "The invoice must be paid within thirty days."
+   ],
+   [
+    "M2",
+    "budget"
+   ],
+   [
+    "M2",
+    "The project was finished under budget."
+   ],
+   [
+    "W2",
+    "expense"
+   ],
+   [
+    "W2",
+    "Travel expenses will be covered by the company."
+   ],
+   [
+    "M1",
+    "revenue"
+   ],
+   [
+    "M1",
+    "Online sales make up half of our revenue."
+   ],
+   [
+    "W1",
+    "profit"
+   ],
+   [
+    "W1",
+    "The company made a profit for the first time."
+   ],
+   [
+    "M2",
+    "estimate"
+   ],
+   [
+    "M2",
+    "Could you give us an estimate for the repairs?"
+   ],
+   [
+    "W2",
+    "reimburse"
+   ],
+   [
+    "W2",
+    "You will be reimbursed for your train fare."
+   ],
+   [
+    "M1",
+    "refund"
+   ],
+   [
+    "M1",
+    "She asked for a full refund."
+   ],
+   [
+    "W1",
+    "deposit"
+   ],
+   [
+    "W1",
+    "A deposit of $100 is required."
+   ],
+   [
+    "M2",
+    "balance"
+   ],
+   [
+    "M2",
+    "You can check your account balance by phone."
+   ],
+   [
+    "W2",
+    "transaction"
+   ],
+   [
+    "W2",
+    "Each transaction is recorded automatically."
+   ],
+   [
+    "M1",
+    "quarter"
+   ],
+   [
+    "M1",
+    "Sales rose in the third quarter."
+   ],
+   [
+    "W1",
+    "fiscal"
+   ],
+   [
+    "W1",
+    "The fiscal year ends in March."
+   ],
+   [
+    "M2",
+    "accounting"
+   ],
+   [
+    "M2",
+    "Send the receipt to the accounting department."
+   ],
+   [
+    "W2",
+    "audit"
+   ],
+   [
+    "W2",
+    "The annual audit starts next week."
+   ],
+   [
+    "M1",
+    "investment"
+   ],
+   [
+    "M1",
+    "The new machine was a wise investment."
+   ],
+   [
+    "W1",
+    "fund"
+   ],
+   [
+    "W1",
+    "The museum is funded by the city."
+   ],
+   [
+    "M2",
+    "overdue"
+   ],
+   [
+    "M2",
+    "Your payment is two weeks overdue."
+   ],
+   [
+    "W2",
+    "reduce"
+   ],
+   [
+    "W2",
+    "We need to reduce our energy costs."
+   ],
+   [
+    "M1",
+    "exceed"
+   ],
+   [
+    "M1",
+    "Orders exceeded our expectations."
+   ]
+  ]
+ },
+ {
+  "id": "v5",
+  "segs": [
+   [
+    "W1",
+    "advertise"
+   ],
+   [
+    "W1",
+    "They advertised the sale on local radio."
+   ],
+   [
+    "M2",
+    "launch"
+   ],
+   [
+    "M2",
+    "The company will launch a new phone in May."
+   ],
+   [
+    "W2",
+    "campaign"
+   ],
+   [
+    "W2",
+    "The campaign attracted many young customers."
+   ],
+   [
+    "M1",
+    "brochure"
+   ],
+   [
+    "M1",
+    "Take a free brochure from the desk."
+   ],
+   [
+    "W1",
+    "survey"
+   ],
+   [
+    "W1",
+    "The survey was completed by 500 customers."
+   ],
+   [
+    "M2",
+    "feedback"
+   ],
+   [
+    "M2",
+    "We welcome feedback from our users."
+   ],
+   [
+    "W2",
+    "loyal"
+   ],
+   [
+    "W2",
+    "Loyal customers receive a special discount."
+   ],
+   [
+    "M1",
+    "target"
+   ],
+   [
+    "M1",
+    "The ad targets people in their twenties."
+   ],
+   [
+    "W1",
+    "competitor"
+   ],
+   [
+    "W1",
+    "Our prices are lower than our competitors’."
+   ],
+   [
+    "M2",
+    "trend"
+   ],
+   [
+    "M2",
+    "The report describes recent trends in travel."
+   ],
+   [
+    "W2",
+    "demand"
+   ],
+   [
+    "W2",
+    "Demand for electric cars is growing."
+   ],
+   [
+    "M1",
+    "range"
+   ],
+   [
+    "M1",
+    "The shop sells a wide range of tea."
+   ],
+   [
+    "W1",
+    "feature"
+   ],
+   [
+    "W1",
+    "The magazine featured our restaurant."
+   ],
+   [
+    "M2",
+    "endorse"
+   ],
+   [
+    "M2",
+    "The product is endorsed by a famous chef."
+   ],
+   [
+    "W2",
+    "exhibit"
+   ],
+   [
+    "W2",
+    "We exhibited our products at the trade show."
+   ],
+   [
+    "M1",
+    "representative"
+   ],
+   [
+    "M1",
+    "A sales representative will call you tomorrow."
+   ],
+   [
+    "W1",
+    "prospective"
+   ],
+   [
+    "W1",
+    "The guide is for prospective buyers."
+   ],
+   [
+    "M2",
+    "strategy"
+   ],
+   [
+    "M2",
+    "The team presented a new sales strategy."
+   ],
+   [
+    "W2",
+    "reputation"
+   ],
+   [
+    "W2",
+    "The hotel has a reputation for good service."
+   ],
+   [
+    "M1",
+    "boost"
+   ],
+   [
+    "M1",
+    "The event boosted sales by ten percent."
+   ]
+  ]
+ },
+ {
+  "id": "v6",
+  "segs": [
+   [
+    "W1",
+    "shipment"
+   ],
+   [
+    "W1",
+    "The shipment arrived a day early."
+   ],
+   [
+    "M2",
+    "warehouse"
+   ],
+   [
+    "M2",
+    "The goods are stored in a warehouse."
+   ],
+   [
+    "W2",
+    "inventory"
+   ],
+   [
+    "W2",
+    "We check our inventory every Sunday."
+   ],
+   [
+    "M1",
+    "supplier"
+   ],
+   [
+    "M1",
+    "We are looking for a new paper supplier."
+   ],
+   [
+    "W1",
+    "purchase"
+   ],
+   [
+    "W1",
+    "Tickets can be purchased online."
+   ],
+   [
+    "M2",
+    "deliver"
+   ],
+   [
+    "M2",
+    "The desk will be delivered on Friday."
+   ],
+   [
+    "W2",
+    "delay"
+   ],
+   [
+    "W2",
+    "The flight was delayed by fog."
+   ],
+   [
+    "M1",
+    "track"
+   ],
+   [
+    "M1",
+    "You can track your package on our app."
+   ],
+   [
+    "W1",
+    "bulk"
+   ],
+   [
+    "W1",
+    "We buy paper in bulk to save money."
+   ],
+   [
+    "M2",
+    "quantity"
+   ],
+   [
+    "M2",
+    "Please check the quantity before you order."
+   ],
+   [
+    "W2",
+    "available"
+   ],
+   [
+    "W2",
+    "The shirt is available in four colors."
+   ],
+   [
+    "M1",
+    "out of stock"
+   ],
+   [
+    "M1",
+    "I’m sorry, that size is out of stock."
+   ],
+   [
+    "W1",
+    "fragile"
+   ],
+   [
+    "W1",
+    "Mark the box if the contents are fragile."
+   ],
+   [
+    "M2",
+    "freight"
+   ],
+   [
+    "M2",
+    "Freight costs have risen sharply."
+   ],
+   [
+    "W2",
+    "customs"
+   ],
+   [
+    "W2",
+    "The package is being held at customs."
+   ],
+   [
+    "M1",
+    "load"
+   ],
+   [
+    "M1",
+    "Workers are loading boxes onto a truck."
+   ],
+   [
+    "W1",
+    "container"
+   ],
+   [
+    "W1",
+    "Store the powder in a dry container."
+   ],
+   [
+    "M2",
+    "vendor"
+   ],
+   [
+    "M2",
+    "Several vendors sent us price lists."
+   ],
+   [
+    "W2",
+    "expedite"
+   ],
+   [
+    "W2",
+    "We paid extra to expedite the order."
+   ],
+   [
+    "M1",
+    "defective"
+   ],
+   [
+    "M1",
+    "Defective items will be replaced for free."
+   ]
+  ]
+ },
+ {
+  "id": "v7",
+  "segs": [
+   [
+    "W1",
+    "manufacture"
+   ],
+   [
+    "W1",
+    "These parts are manufactured in Vietnam."
+   ],
+   [
+    "M2",
+    "assemble"
+   ],
+   [
+    "M2",
+    "The chair is easy to assemble."
+   ],
+   [
+    "W2",
+    "facility"
+   ],
+   [
+    "W2",
+    "The new facility will employ 200 people."
+   ],
+   [
+    "M1",
+    "inspect"
+   ],
+   [
+    "M1",
+    "Engineers inspect the bridge every year."
+   ],
+   [
+    "W1",
+    "quality"
+   ],
+   [
+    "W1",
+    "We never compromise on quality."
+   ],
+   [
+    "M2",
+    "durable"
+   ],
+   [
+    "M2",
+    "The bag is made of durable cloth."
+   ],
+   [
+    "W2",
+    "material"
+   ],
+   [
+    "W2",
+    "We use only natural materials."
+   ],
+   [
+    "M1",
+    "efficient"
+   ],
+   [
+    "M1",
+    "The new system is much more efficient."
+   ],
+   [
+    "W1",
+    "capacity"
+   ],
+   [
+    "W1",
+    "The hall has a seating capacity of 800."
+   ],
+   [
+    "M2",
+    "output"
+   ],
+   [
+    "M2",
+    "Factory output rose by five percent."
+   ],
+   [
+    "W2",
+    "operate"
+   ],
+   [
+    "W2",
+    "Can you operate this machine?"
+   ],
+   [
+    "M1",
+    "procedure"
+   ],
+   [
+    "M1",
+    "Follow the safety procedures at all times."
+   ],
+   [
+    "W1",
+    "precise"
+   ],
+   [
+    "W1",
+    "The job requires precise measurements."
+   ],
+   [
+    "M2",
+    "prototype"
+   ],
+   [
+    "M2",
+    "Engineers tested the first prototype."
+   ],
+   [
+    "W2",
+    "component"
+   ],
+   [
+    "W2",
+    "One small component was missing."
+   ],
+   [
+    "M1",
+    "malfunction"
+   ],
+   [
+    "M1",
+    "A malfunction stopped the production line."
+   ],
+   [
+    "W1",
+    "hazardous"
+   ],
+   [
+    "W1",
+    "Wear gloves when handling hazardous materials."
+   ],
+   [
+    "M2",
+    "protective"
+   ],
+   [
+    "M2",
+    "Visitors must wear protective glasses."
+   ],
+   [
+    "W2",
+    "modify"
+   ],
+   [
+    "W2",
+    "The design was modified after the test."
+   ],
+   [
+    "M1",
+    "warranty"
+   ],
+   [
+    "M1",
+    "The oven comes with a two-year warranty."
+   ]
+  ]
+ },
+ {
+  "id": "v8",
+  "segs": [
+   [
+    "W1",
+    "itinerary"
+   ],
+   [
+    "W1",
+    "I’ll e-mail you the itinerary tonight."
+   ],
+   [
+    "M2",
+    "departure"
+   ],
+   [
+    "M2",
+    "Departure is scheduled for 9:15."
+   ],
+   [
+    "W2",
+    "accommodation"
+   ],
+   [
+    "W2",
+    "The price includes accommodation and meals."
+   ],
+   [
+    "M1",
+    "reservation"
+   ],
+   [
+    "M1",
+    "I’d like to make a reservation for two."
+   ],
+   [
+    "W1",
+    "confirm"
+   ],
+   [
+    "W1",
+    "Please confirm your booking by e-mail."
+   ],
+   [
+    "M2",
+    "luggage"
+   ],
+   [
+    "M2",
+    "You may bring one piece of luggage."
+   ],
+   [
+    "W2",
+    "passenger"
+   ],
+   [
+    "W2",
+    "Passengers should board through Gate 5."
+   ],
+   [
+    "M1",
+    "destination"
+   ],
+   [
+    "M1",
+    "Kyoto is a popular tourist destination."
+   ],
+   [
+    "W1",
+    "fare"
+   ],
+   [
+    "W1",
+    "Bus fares will go up in April."
+   ],
+   [
+    "M2",
+    "aisle"
+   ],
+   [
+    "M2",
+    "Would you prefer an aisle seat?"
+   ],
+   [
+    "W2",
+    "commute"
+   ],
+   [
+    "W2",
+    "She commutes to work by bicycle."
+   ],
+   [
+    "M1",
+    "connecting flight"
+   ],
+   [
+    "M1",
+    "We missed our connecting flight."
+   ],
+   [
+    "W1",
+    "abroad"
+   ],
+   [
+    "W1",
+    "He often travels abroad on business."
+   ],
+   [
+    "M2",
+    "expense report"
+   ],
+   [
+    "M2",
+    "Attach your receipts to the expense report."
+   ],
+   [
+    "W2",
+    "vehicle"
+   ],
+   [
+    "W2",
+    "Rental vehicles must be returned by noon."
+   ],
+   [
+    "M1",
+    "detour"
+   ],
+   [
+    "M1",
+    "We took a detour because of roadwork."
+   ],
+   [
+    "W1",
+    "currency"
+   ],
+   [
+    "W1",
+    "You can exchange currency at the airport."
+   ],
+   [
+    "M2",
+    "complimentary"
+   ],
+   [
+    "M2",
+    "Guests receive a complimentary breakfast."
+   ],
+   [
+    "W2",
+    "vacancy"
+   ],
+   [
+    "W2",
+    "The hotel has no vacancies tonight."
+   ],
+   [
+    "M1",
+    "accompany"
+   ],
+   [
+    "M1",
+    "An interpreter will accompany the visitors."
+   ]
+  ]
+ },
+ {
+  "id": "v9",
+  "segs": [
+   [
+    "W1",
+    "property"
+   ],
+   [
+    "W1",
+    "The property is close to the station."
+   ],
+   [
+    "M2",
+    "lease"
+   ],
+   [
+    "M2",
+    "The lease ends in September."
+   ],
+   [
+    "W2",
+    "tenant"
+   ],
+   [
+    "W2",
+    "The tenant pays for water and electricity."
+   ],
+   [
+    "M1",
+    "landlord"
+   ],
+   [
+    "M1",
+    "The landlord agreed to repair the roof."
+   ],
+   [
+    "W1",
+    "renovate"
+   ],
+   [
+    "W1",
+    "The lobby was renovated last winter."
+   ],
+   [
+    "M2",
+    "construction"
+   ],
+   [
+    "M2",
+    "The road is closed for construction."
+   ],
+   [
+    "W2",
+    "located"
+   ],
+   [
+    "W2",
+    "The office is located on the third floor."
+   ],
+   [
+    "M1",
+    "convenient"
+   ],
+   [
+    "M1",
+    "The hotel is convenient for the airport."
+   ],
+   [
+    "W1",
+    "spacious"
+   ],
+   [
+    "W1",
+    "The apartment has a spacious kitchen."
+   ],
+   [
+    "M2",
+    "furnished"
+   ],
+   [
+    "M2",
+    "We are looking for a furnished room."
+   ],
+   [
+    "W2",
+    "utilities"
+   ],
+   [
+    "W2",
+    "Utilities are included in the rent."
+   ],
+   [
+    "M1",
+    "resident"
+   ],
+   [
+    "M1",
+    "Residents can use the gym for free."
+   ],
+   [
+    "W1",
+    "entrance"
+   ],
+   [
+    "W1",
+    "Meet me at the main entrance."
+   ],
+   [
+    "M2",
+    "adjacent"
+   ],
+   [
+    "M2",
+    "The parking area is adjacent to the hall."
+   ],
+   [
+    "W2",
+    "architect"
+   ],
+   [
+    "W2",
+    "The architect presented two designs."
+   ],
+   [
+    "M1",
+    "accessible"
+   ],
+   [
+    "M1",
+    "The museum is easily accessible by bus."
+   ],
+   [
+    "W1",
+    "premises"
+   ],
+   [
+    "W1",
+    "Smoking is not allowed on the premises."
+   ],
+   [
+    "M2",
+    "relocate"
+   ],
+   [
+    "M2",
+    "The firm will relocate to a larger building."
+   ],
+   [
+    "W2",
+    "landscape"
+   ],
+   [
+    "W2",
+    "The garden has won landscape awards."
+   ],
+   [
+    "M1",
+    "occupy"
+   ],
+   [
+    "M1",
+    "A law firm occupies the top floor."
+   ]
+  ]
+ },
+ {
+  "id": "v10",
+  "segs": [
+   [
+    "W1",
+    "complaint"
+   ],
+   [
+    "W1",
+    "We received a complaint about the noise."
+   ],
+   [
+    "M2",
+    "apologize"
+   ],
+   [
+    "M2",
+    "We apologize for the late reply."
+   ],
+   [
+    "W2",
+    "inconvenience"
+   ],
+   [
+    "W2",
+    "We are sorry for any inconvenience."
+   ],
+   [
+    "M1",
+    "inquiry"
+   ],
+   [
+    "M1",
+    "Thank you for your inquiry about our tours."
+   ],
+   [
+    "W1",
+    "respond"
+   ],
+   [
+    "W1",
+    "We respond to every message within a day."
+   ],
+   [
+    "M2",
+    "resolve"
+   ],
+   [
+    "M2",
+    "The problem was resolved quickly."
+   ],
+   [
+    "W2",
+    "satisfied"
+   ],
+   [
+    "W2",
+    "Most guests were satisfied with their stay."
+   ],
+   [
+    "M1",
+    "exchange"
+   ],
+   [
+    "M1",
+    "Can I exchange this for a larger size?"
+   ],
+   [
+    "W1",
+    "receipt"
+   ],
+   [
+    "W1",
+    "Keep your receipt in case you need a refund."
+   ],
+   [
+    "M2",
+    "merchandise"
+   ],
+   [
+    "M2",
+    "All merchandise is 20 percent off today."
+   ],
+   [
+    "W2",
+    "patron"
+   ],
+   [
+    "W2",
+    "Library patrons may borrow ten books."
+   ],
+   [
+    "M1",
+    "subscribe"
+   ],
+   [
+    "M1",
+    "Over 3,000 people subscribe to the magazine."
+   ],
+   [
+    "W1",
+    "eligible"
+   ],
+   [
+    "W1",
+    "Students are eligible for a discount."
+   ],
+   [
+    "M2",
+    "exclusive"
+   ],
+   [
+    "M2",
+    "Members enjoy exclusive offers."
+   ],
+   [
+    "W2",
+    "courteous"
+   ],
+   [
+    "W2",
+    "The staff were friendly and courteous."
+   ],
+   [
+    "M1",
+    "assistance"
+   ],
+   [
+    "M1",
+    "Call this number if you need assistance."
+   ],
+   [
+    "W1",
+    "prompt"
+   ],
+   [
+    "W1",
+    "Thank you for your prompt reply."
+   ],
+   [
+    "M2",
+    "cashier"
+   ],
+   [
+    "M2",
+    "Please show the coupon to the cashier."
+   ],
+   [
+    "W2",
+    "retail"
+   ],
+   [
+    "W2",
+    "She has ten years of retail experience."
+   ],
+   [
+    "M1",
+    "guarantee"
+   ],
+   [
+    "M1",
+    "We guarantee next-day delivery."
+   ]
+  ]
+ },
+ {
+  "id": "v11",
+  "segs": [
+   [
+    "W1",
+    "approximately"
+   ],
+   [
+    "W1",
+    "The tour takes approximately two hours."
+   ],
+   [
+    "M2",
+    "currently"
+   ],
+   [
+    "M2",
+    "The position is currently open."
+   ],
+   [
+    "W2",
+    "previously"
+   ],
+   [
+    "W2",
+    "He previously worked for a bank."
+   ],
+   [
+    "M1",
+    "eventually"
+   ],
+   [
+    "M1",
+    "The two firms eventually merged."
+   ],
+   [
+    "W1",
+    "frequently"
+   ],
+   [
+    "W1",
+    "These questions are frequently asked."
+   ],
+   [
+    "M2",
+    "immediately"
+   ],
+   [
+    "M2",
+    "Please report any damage immediately."
+   ],
+   [
+    "W2",
+    "temporarily"
+   ],
+   [
+    "W2",
+    "The store is temporarily closed."
+   ],
+   [
+    "M1",
+    "significantly"
+   ],
+   [
+    "M1",
+    "Costs have fallen significantly."
+   ],
+   [
+    "W1",
+    "relatively"
+   ],
+   [
+    "W1",
+    "The process is relatively simple."
+   ],
+   [
+    "M2",
+    "nearly"
+   ],
+   [
+    "M2",
+    "Nearly all the seats were taken."
+   ],
+   [
+    "W2",
+    "hardly"
+   ],
+   [
+    "W2",
+    "There is hardly any paper left."
+   ],
+   [
+    "M1",
+    "otherwise"
+   ],
+   [
+    "M1",
+    "Book early; otherwise, you may not get a seat."
+   ],
+   [
+    "W1",
+    "therefore"
+   ],
+   [
+    "W1",
+    "It rained; therefore, the event was moved indoors."
+   ],
+   [
+    "M2",
+    "however"
+   ],
+   [
+    "M2",
+    "The room is small; however, it has a nice view."
+   ],
+   [
+    "W2",
+    "furthermore"
+   ],
+   [
+    "W2",
+    "The plan is cheap; furthermore, it is simple."
+   ],
+   [
+    "M1",
+    "although"
+   ],
+   [
+    "M1",
+    "Although it was late, we finished the work."
+   ],
+   [
+    "W1",
+    "unless"
+   ],
+   [
+    "W1",
+    "You cannot enter unless you have a pass."
+   ],
+   [
+    "M2",
+    "whereas"
+   ],
+   [
+    "M2",
+    "Sales rose in Asia, whereas they fell in Europe."
+   ],
+   [
+    "W2",
+    "despite"
+   ],
+   [
+    "W2",
+    "Despite the rain, many people came."
+   ],
+   [
+    "M1",
+    "according to"
+   ],
+   [
+    "M1",
+    "According to the report, prices will rise."
+   ]
+  ]
+ },
+ {
+  "id": "v12",
+  "segs": [
+   [
+    "W1",
+    "issue"
+   ],
+   [
+    "W1",
+    "The article is in the May issue."
+   ],
+   [
+    "M2",
+    "address"
+   ],
+   [
+    "M2",
+    "We must address this problem today."
+   ],
+   [
+    "W2",
+    "book"
+   ],
+   [
+    "W2",
+    "I booked a table for six."
+   ],
+   [
+    "M1",
+    "cover"
+   ],
+   [
+    "M1",
+    "The fee covers lunch and drinks."
+   ],
+   [
+    "W1",
+    "present"
+   ],
+   [
+    "W1",
+    "All members were present at the meeting."
+   ],
+   [
+    "M2",
+    "subject to"
+   ],
+   [
+    "M2",
+    "Prices are subject to change."
+   ],
+   [
+    "W2",
+    "outstanding"
+   ],
+   [
+    "W2",
+    "You have an outstanding balance of $40."
+   ],
+   [
+    "M1",
+    "term"
+   ],
+   [
+    "M1",
+    "The term of the loan is five years."
+   ],
+   [
+    "W1",
+    "figure"
+   ],
+   [
+    "W1",
+    "The latest sales figures look good."
+   ],
+   [
+    "M2",
+    "run"
+   ],
+   [
+    "M2",
+    "She runs a small design company."
+   ],
+   [
+    "W2",
+    "charge"
+   ],
+   [
+    "W2",
+    "Delivery is free of charge."
+   ],
+   [
+    "M1",
+    "notice"
+   ],
+   [
+    "M1",
+    "Give one month’s notice before moving out."
+   ],
+   [
+    "W1",
+    "position"
+   ],
+   [
+    "W1",
+    "She applied for a position in finance."
+   ],
+   [
+    "M2",
+    "field"
+   ],
+   [
+    "M2",
+    "He is an expert in the field of energy."
+   ],
+   [
+    "W2",
+    "draft"
+   ],
+   [
+    "W2",
+    "I’ll send you a draft by noon."
+   ],
+   [
+    "M1",
+    "raise"
+   ],
+   [
+    "M1",
+    "The event raised $5,000 for the school."
+   ],
+   [
+    "W1",
+    "meet"
+   ],
+   [
+    "W1",
+    "This product meets all safety standards."
+   ],
+   [
+    "M2",
+    "account"
+   ],
+   [
+    "M2",
+    "He manages our largest account."
+   ],
+   [
+    "W2",
+    "due"
+   ],
+   [
+    "W2",
+    "The report is due on Friday."
+   ],
+   [
+    "M1",
+    "note"
+   ],
+   [
+    "M1",
+    "Please note that the office is closed today."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,962 @@
+{
+"applicant": [
+null,
+0.92
+],
+"candidate": [
+60,
+0.92
+],
+"résumé": [
+null,
+0.92
+],
+"qualified": [
+null,
+0.92
+],
+"hire": [
+"carrier",
+"The next word is: "
+],
+"recruit": [
+null,
+0.92
+],
+"employee": [
+null,
+0.92
+],
+"supervisor": [
+null,
+0.92
+],
+"promotion": [
+null,
+0.92
+],
+"transfer": [
+null,
+0.92
+],
+"resign": [
+null,
+0.92
+],
+"retire": [
+null,
+0.92
+],
+"benefits": [
+null,
+0.92
+],
+"evaluate": [
+60,
+0.92
+],
+"appoint": [
+60,
+0.92
+],
+"personnel": [
+null,
+0.92
+],
+"colleague": [
+null,
+0.92
+],
+"requirement": [
+110,
+0.92
+],
+"probation": [
+"carrier",
+"Please repeat after me: "
+],
+"workforce": [
+null,
+0.92
+],
+"agenda": [
+null,
+0.92
+],
+"attend": [
+110,
+0.92
+],
+"postpone": [
+"carrier",
+"Please repeat after me: "
+],
+"schedule": [
+null,
+0.92
+],
+"conduct": [
+null,
+0.92
+],
+"minutes": [
+null,
+0.92
+],
+"proposal": [
+"carrier",
+"Please repeat after me: "
+],
+"consensus": [
+null,
+0.92
+],
+"deadline": [
+null,
+0.92
+],
+"assign": [
+110,
+0.92
+],
+"submit": [
+"carrier",
+"Please repeat after me: "
+],
+"distribute": [
+null,
+0.92
+],
+"equipment": [
+null,
+0.92
+],
+"supplies": [
+60,
+0.92
+],
+"install": [
+null,
+0.92
+],
+"maintenance": [
+null,
+0.92
+],
+"headquarters": [
+null,
+0.92
+],
+"branch": [
+"carrier",
+"Please repeat after me: "
+],
+"department": [
+"carrier",
+"Please repeat after me: "
+],
+"convene": [
+null,
+0.92
+],
+"contract": [
+null,
+0.92
+],
+"agreement": [
+null,
+0.92
+],
+"negotiate": [
+null,
+0.92
+],
+"terms": [
+null,
+0.92
+],
+"expire": [
+null,
+0.92
+],
+"renew": [
+"carrier",
+"Please repeat after me: "
+],
+"valid": [
+null,
+0.92
+],
+"comply": [
+null,
+0.92
+],
+"regulation": [
+null,
+0.92
+],
+"policy": [
+null,
+0.92
+],
+"authorize": [
+null,
+0.92
+],
+"approve": [
+60,
+0.92
+],
+"confidential": [
+null,
+0.92
+],
+"mandatory": [
+null,
+0.92
+],
+"obligation": [
+null,
+0.92
+],
+"signature": [
+null,
+0.92
+],
+"document": [
+null,
+0.92
+],
+"enclose": [
+"carrier",
+"The next word is: "
+],
+"party": [
+null,
+0.92
+],
+"liable": [
+null,
+0.92
+],
+"invoice": [
+null,
+0.92
+],
+"budget": [
+null,
+0.92
+],
+"expense": [
+null,
+0.92
+],
+"revenue": [
+null,
+0.92
+],
+"profit": [
+null,
+0.92
+],
+"estimate": [
+"carrier",
+"Say this word. "
+],
+"reimburse": [
+"carrier",
+"Please repeat after me: "
+],
+"refund": [
+null,
+0.92
+],
+"deposit": [
+null,
+0.92
+],
+"balance": [
+null,
+0.92
+],
+"transaction": [
+60,
+0.92
+],
+"quarter": [
+null,
+0.92
+],
+"fiscal": [
+30,
+0.92
+],
+"accounting": [
+null,
+0.92
+],
+"audit": [
+"carrier",
+"Please repeat after me: "
+],
+"investment": [
+null,
+0.92
+],
+"fund": [
+null,
+0.92
+],
+"overdue": [
+"carrier",
+"Please repeat after me: "
+],
+"reduce": [
+null,
+0.92
+],
+"exceed": [
+null,
+0.92
+],
+"advertise": [
+110,
+0.92
+],
+"launch": [
+200,
+0.9
+],
+"campaign": [
+"carrier",
+"Please repeat after me: "
+],
+"brochure": [
+60,
+0.92
+],
+"survey": [
+null,
+0.92
+],
+"feedback": [
+null,
+0.92
+],
+"loyal": [
+null,
+0.92
+],
+"target": [
+60,
+0.92
+],
+"competitor": [
+null,
+0.92
+],
+"trend": [
+null,
+0.92
+],
+"demand": [
+"carrier",
+"Please repeat after me: "
+],
+"range": [
+60,
+0.92
+],
+"feature": [
+null,
+0.92
+],
+"endorse": [
+"carrier",
+"The next word is: "
+],
+"exhibit": [
+null,
+0.92
+],
+"representative": [
+null,
+0.92
+],
+"prospective": [
+60,
+0.92
+],
+"strategy": [
+60,
+0.92
+],
+"reputation": [
+null,
+0.92
+],
+"boost": [
+null,
+0.92
+],
+"shipment": [
+null,
+0.92
+],
+"warehouse": [
+null,
+0.92
+],
+"inventory": [
+null,
+0.92
+],
+"supplier": [
+null,
+0.92
+],
+"purchase": [
+null,
+0.92
+],
+"deliver": [
+null,
+0.92
+],
+"delay": [
+null,
+0.92
+],
+"track": [
+null,
+0.92
+],
+"bulk": [
+null,
+0.92
+],
+"quantity": [
+null,
+0.92
+],
+"available": [
+null,
+0.92
+],
+"out of stock": [
+null,
+0.92
+],
+"fragile": [
+null,
+0.92
+],
+"freight": [
+"carrier",
+"Now, the word is, "
+],
+"customs": [
+"carrier",
+"Please repeat after me: "
+],
+"load": [
+null,
+0.92
+],
+"container": [
+null,
+0.92
+],
+"vendor": [
+null,
+0.92
+],
+"expedite": [
+30,
+0.92
+],
+"defective": [
+60,
+0.8
+],
+"manufacture": [
+null,
+0.92
+],
+"assemble": [
+30,
+0.92
+],
+"facility": [
+"carrier",
+"Please repeat after me: "
+],
+"inspect": [
+null,
+0.92
+],
+"quality": [
+null,
+0.92
+],
+"durable": [
+null,
+0.92
+],
+"material": [
+null,
+0.92
+],
+"efficient": [
+null,
+0.92
+],
+"capacity": [
+null,
+0.92
+],
+"output": [
+"carrier",
+"The next word is: "
+],
+"operate": [
+"carrier",
+"Please repeat after me: "
+],
+"procedure": [
+null,
+0.92
+],
+"precise": [
+null,
+0.92
+],
+"prototype": [
+60,
+0.92
+],
+"component": [
+"carrier",
+"Please repeat after me: "
+],
+"malfunction": [
+null,
+0.92
+],
+"hazardous": [
+null,
+0.92
+],
+"protective": [
+null,
+0.92
+],
+"modify": [
+null,
+0.92
+],
+"warranty": [
+null,
+0.92
+],
+"itinerary": [
+null,
+0.92
+],
+"departure": [
+null,
+0.92
+],
+"accommodation": [
+null,
+0.92
+],
+"reservation": [
+null,
+0.92
+],
+"confirm": [
+null,
+0.92
+],
+"luggage": [
+60,
+0.92
+],
+"passenger": [
+30,
+0.92
+],
+"destination": [
+null,
+0.92
+],
+"fare": [
+"carrier",
+"Please repeat after me: "
+],
+"aisle": [
+"carrier",
+"Number five. "
+],
+"commute": [
+"carrier",
+"Please repeat after me: "
+],
+"connecting flight": [
+null,
+0.92
+],
+"abroad": [
+null,
+0.92
+],
+"expense report": [
+null,
+0.92
+],
+"vehicle": [
+null,
+0.92
+],
+"detour": [
+"carrier",
+"Please repeat after me: "
+],
+"currency": [
+null,
+0.92
+],
+"complimentary": [
+60,
+0.92
+],
+"vacancy": [
+null,
+0.92
+],
+"accompany": [
+"carrier",
+"The next word is: "
+],
+"property": [
+"carrier",
+"Please repeat after me: "
+],
+"lease": [
+"carrier",
+"The next word is: "
+],
+"tenant": [
+30,
+0.92
+],
+"landlord": [
+null,
+0.92
+],
+"renovate": [
+null,
+0.92
+],
+"construction": [
+null,
+0.92
+],
+"located": [
+null,
+0.92
+],
+"convenient": [
+null,
+0.92
+],
+"spacious": [
+"carrier",
+"Please repeat after me: "
+],
+"furnished": [
+200,
+0.9
+],
+"utilities": [
+null,
+0.92
+],
+"resident": [
+60,
+0.92
+],
+"entrance": [
+null,
+0.92
+],
+"adjacent": [
+null,
+0.92
+],
+"architect": [
+"carrier",
+"Please repeat after me: "
+],
+"accessible": [
+60,
+0.92
+],
+"premises": [
+60,
+0.92
+],
+"relocate": [
+null,
+0.92
+],
+"landscape": [
+null,
+0.92
+],
+"occupy": [
+null,
+0.92
+],
+"complaint": [
+null,
+0.92
+],
+"apologize": [
+200,
+0.9
+],
+"inconvenience": [
+null,
+0.92
+],
+"inquiry": [
+null,
+0.92
+],
+"respond": [
+null,
+0.92
+],
+"resolve": [
+null,
+0.92
+],
+"satisfied": [
+null,
+0.92
+],
+"exchange": [
+null,
+0.92
+],
+"receipt": [
+null,
+0.92
+],
+"merchandise": [
+null,
+0.92
+],
+"patron": [
+"carrier",
+"Please repeat after me: "
+],
+"subscribe": [
+null,
+0.92
+],
+"eligible": [
+null,
+0.92
+],
+"exclusive": [
+null,
+0.92
+],
+"courteous": [
+"carrier",
+"Please repeat after me: "
+],
+"assistance": [
+null,
+0.92
+],
+"prompt": [
+"carrier",
+"Please repeat after me: "
+],
+"cashier": [
+60,
+0.92
+],
+"retail": [
+null,
+0.92
+],
+"guarantee": [
+null,
+0.92
+],
+"approximately": [
+null,
+0.92
+],
+"currently": [
+null,
+0.92
+],
+"previously": [
+null,
+0.92
+],
+"eventually": [
+null,
+0.92
+],
+"frequently": [
+null,
+0.92
+],
+"immediately": [
+"carrier",
+"Please repeat after me: "
+],
+"temporarily": [
+null,
+0.92
+],
+"significantly": [
+200,
+0.9
+],
+"relatively": [
+null,
+0.92
+],
+"nearly": [
+null,
+0.92
+],
+"hardly": [
+null,
+0.92
+],
+"otherwise": [
+60,
+0.92
+],
+"therefore": [
+null,
+0.92
+],
+"however": [
+110,
+0.8
+],
+"furthermore": [
+null,
+0.92
+],
+"although": [
+110,
+0.92
+],
+"unless": [
+null,
+0.92
+],
+"whereas": [
+null,
+0.92
+],
+"despite": [
+null,
+0.92
+],
+"according to": [
+null,
+0.92
+],
+"issue": [
+null,
+0.92
+],
+"address": [
+null,
+0.92
+],
+"book": [
+null,
+0.92
+],
+"cover": [
+null,
+0.92
+],
+"present": [
+null,
+0.92
+],
+"subject to": [
+null,
+0.92
+],
+"outstanding": [
+null,
+0.92
+],
+"term": [
+null,
+0.92
+],
+"figure": [
+null,
+0.92
+],
+"run": [
+null,
+0.92
+],
+"charge": [
+null,
+0.92
+],
+"notice": [
+null,
+0.92
+],
+"position": [
+null,
+0.92
+],
+"field": [
+null,
+0.92
+],
+"draft": [
+null,
+0.92
+],
+"raise": [
+null,
+0.92
+],
+"meet": [
+"carrier",
+"Please repeat after me: "
+],
+"account": [
+"carrier",
+"The next word is: "
+],
+"due": [
+60,
+0.92
+],
+"note": [
+null,
+0.92
+]
+}
